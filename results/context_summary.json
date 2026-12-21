@@ -1,0 +1,5258 @@
+{
+  "auc_interpretation": "Raw scores from differently fit folds are never pooled for AUROC. Report each fold and a positive-negative-pair-weighted within-fold combination. Bootstrap combination is undefined if any fold loses a class.",
+  "completed_utc": "2026-10-21T18:38:05.365777+00:00",
+  "counts": {
+    "by_class": {
+      "airplane": {
+        "groups": 28,
+        "sources": 46
+      },
+      "bird": {
+        "groups": 4,
+        "sources": 25
+      },
+      "drone": {
+        "groups": 4,
+        "sources": 96
+      },
+      "helicopter": {
+        "groups": 10,
+        "sources": 48
+      }
+    },
+    "groups": 43,
+    "negative_groups": 41,
+    "negative_sources": 119,
+    "positive_groups": 4,
+    "positive_sources": 96,
+    "sources": 215
+  },
+  "decision_inputs": [
+    {
+      "border_auc_lower_bound_above_chance": true,
+      "central_fpr_upper_difference_below_zero": false,
+      "central_recall_at_least_target": false,
+      "seed": 17,
+      "weighted_auc_undefined_bootstrap_fraction": 0.667
+    },
+    {
+      "border_auc_lower_bound_above_chance": true,
+      "central_fpr_upper_difference_below_zero": false,
+      "central_recall_at_least_target": false,
+      "seed": 29,
+      "weighted_auc_undefined_bootstrap_fraction": 0.6515
+    },
+    {
+      "border_auc_lower_bound_above_chance": true,
+      "central_fpr_upper_difference_below_zero": false,
+      "central_recall_at_least_target": false,
+      "seed": 43,
+      "weighted_auc_undefined_bootstrap_fraction": 0.668
+    }
+  ],
+  "head_run_n": 27,
+  "representation_interpretation": "Central and border masks are fixed geometry, not segmentation. Border predictivity demonstrates available context information, not causal reliance by the full-view model.",
+  "scope": "Exploratory out-of-fold evaluation on reused original development sources. Historical test excluded. Proxy scene groups are not verified independent sessions.",
+  "seeds": {
+    "17": {
+      "border": {
+        "auc": {
+          "all_folds_defined": true,
+          "per_fold": {
+            "0": {
+              "auroc": 0.8094444444444444,
+              "negative_n": 72,
+              "positive_n": 50,
+              "positive_negative_pairs": 3600
+            },
+            "1": {
+              "auroc": 0.7246376811594203,
+              "negative_n": 23,
+              "positive_n": 27,
+              "positive_negative_pairs": 621
+            },
+            "2": {
+              "auroc": 0.7258771929824561,
+              "negative_n": 24,
+              "positive_n": 19,
+              "positive_negative_pairs": 456
+            }
+          },
+          "total_within_fold_pairs": 4677,
+          "weighted_within_fold_auroc": 0.7900363480863801,
+          "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+        },
+        "decisions": {
+          "accuracy": 0.7395348837209302,
+          "birds": {
+            "false_positive_rate": 0.56,
+            "fp": 14,
+            "group_n": 4,
+            "n": 25
+          },
+          "by_negative_class": {
+            "airplane": {
+              "false_positive_rate": 0.2826086956521739,
+              "fp": 13,
+              "n": 46
+            },
+            "bird": {
+              "false_positive_rate": 0.56,
+              "fp": 14,
+              "n": 25
+            },
+            "helicopter": {
+              "false_positive_rate": 0.25,
+              "fp": 12,
+              "n": 48
+            }
+          },
+          "counts": {
+            "by_class": {
+              "airplane": {
+                "groups": 28,
+                "sources": 46
+              },
+              "bird": {
+                "groups": 4,
+                "sources": 25
+              },
+              "drone": {
+                "groups": 4,
+                "sources": 96
+              },
+              "helicopter": {
+                "groups": 10,
+                "sources": 48
+              }
+            },
+            "groups": 43,
+            "negative_groups": 41,
+            "negative_sources": 119,
+            "positive_groups": 4,
+            "positive_sources": 96,
+            "sources": 215
+          },
+          "false_positive_rate": 0.3277310924369748,
+          "fn": 17,
+          "fp": 39,
+          "other_negatives": {
+            "false_positive_rate": 0.26595744680851063,
+            "fp": 25,
+            "group_n": 37,
+            "n": 94
+          },
+          "recall": 0.8229166666666666,
+          "tn": 80,
+          "tp": 79
+        },
+        "per_fold": {
+          "0": {
+            "accuracy": 0.7622950819672131,
+            "auroc": 0.8094444444444444,
+            "birds": {
+              "false_positive_rate": 0.5,
+              "fp": 10,
+              "group_n": 1,
+              "n": 20
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.2,
+                "fp": 3,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 0.5,
+                "fp": 10,
+                "n": 20
+              },
+              "helicopter": {
+                "false_positive_rate": 0.10810810810810811,
+                "fp": 4,
+                "n": 37
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 5,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 20
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 50
+                },
+                "helicopter": {
+                  "groups": 1,
+                  "sources": 37
+                }
+              },
+              "groups": 7,
+              "negative_groups": 6,
+              "negative_sources": 72,
+              "positive_groups": 1,
+              "positive_sources": 50,
+              "sources": 122
+            },
+            "false_positive_rate": 0.2361111111111111,
+            "fn": 12,
+            "fp": 17,
+            "other_negatives": {
+              "false_positive_rate": 0.1346153846153846,
+              "fp": 7,
+              "group_n": 5,
+              "n": 52
+            },
+            "recall": 0.76,
+            "tn": 55,
+            "tp": 38,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.7456140350877193,
+              "auroc": 0.7912337662337663,
+              "birds": {
+                "false_positive_rate": 0.5,
+                "fp": 10,
+                "group_n": 1,
+                "n": 20
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.21428571428571427,
+                  "fp": 3,
+                  "n": 14
+                },
+                "bird": {
+                  "false_positive_rate": 0.5,
+                  "fp": 10,
+                  "n": 20
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.1111111111111111,
+                  "fp": 4,
+                  "n": 36
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 5,
+                    "sources": 14
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 20
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 44
+                  },
+                  "helicopter": {
+                    "groups": 1,
+                    "sources": 36
+                  }
+                },
+                "groups": 7,
+                "negative_groups": 6,
+                "negative_sources": 70,
+                "positive_groups": 1,
+                "positive_sources": 44,
+                "sources": 114
+              },
+              "false_positive_rate": 0.24285714285714285,
+              "fn": 12,
+              "fp": 17,
+              "other_negatives": {
+                "false_positive_rate": 0.14,
+                "fp": 7,
+                "group_n": 5,
+                "n": 50
+              },
+              "recall": 0.7272727272727273,
+              "tn": 53,
+              "tp": 32
+            }
+          },
+          "1": {
+            "accuracy": 0.72,
+            "auroc": 0.7246376811594203,
+            "birds": {
+              "false_positive_rate": 1.0,
+              "fp": 2,
+              "group_n": 1,
+              "n": 2
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 5,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 1.0,
+                "fp": 2,
+                "n": 2
+              },
+              "helicopter": {
+                "false_positive_rate": 0.5,
+                "fp": 3,
+                "n": 6
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 11,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 2
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 27
+                },
+                "helicopter": {
+                  "groups": 5,
+                  "sources": 6
+                }
+              },
+              "groups": 17,
+              "negative_groups": 17,
+              "negative_sources": 23,
+              "positive_groups": 1,
+              "positive_sources": 27,
+              "sources": 50
+            },
+            "false_positive_rate": 0.43478260869565216,
+            "fn": 4,
+            "fp": 10,
+            "other_negatives": {
+              "false_positive_rate": 0.38095238095238093,
+              "fp": 8,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.8518518518518519,
+            "tn": 13,
+            "tp": 23,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.7021276595744681,
+              "auroc": 0.7282608695652174,
+              "birds": {
+                "false_positive_rate": 1.0,
+                "fp": 2,
+                "group_n": 1,
+                "n": 2
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 5,
+                  "n": 15
+                },
+                "bird": {
+                  "false_positive_rate": 1.0,
+                  "fp": 2,
+                  "n": 2
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.5,
+                  "fp": 3,
+                  "n": 6
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 11,
+                    "sources": 15
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 2
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 24
+                  },
+                  "helicopter": {
+                    "groups": 5,
+                    "sources": 6
+                  }
+                },
+                "groups": 17,
+                "negative_groups": 17,
+                "negative_sources": 23,
+                "positive_groups": 1,
+                "positive_sources": 24,
+                "sources": 47
+              },
+              "false_positive_rate": 0.43478260869565216,
+              "fn": 4,
+              "fp": 10,
+              "other_negatives": {
+                "false_positive_rate": 0.38095238095238093,
+                "fp": 8,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.8333333333333334,
+              "tn": 13,
+              "tp": 20
+            }
+          },
+          "2": {
+            "accuracy": 0.6976744186046512,
+            "auroc": 0.7258771929824561,
+            "birds": {
+              "false_positive_rate": 0.6666666666666666,
+              "fp": 2,
+              "group_n": 2,
+              "n": 3
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.3125,
+                "fp": 5,
+                "n": 16
+              },
+              "bird": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 2,
+                "n": 3
+              },
+              "helicopter": {
+                "false_positive_rate": 1.0,
+                "fp": 5,
+                "n": 5
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 12,
+                  "sources": 16
+                },
+                "bird": {
+                  "groups": 2,
+                  "sources": 3
+                },
+                "drone": {
+                  "groups": 2,
+                  "sources": 19
+                },
+                "helicopter": {
+                  "groups": 4,
+                  "sources": 5
+                }
+              },
+              "groups": 19,
+              "negative_groups": 18,
+              "negative_sources": 24,
+              "positive_groups": 2,
+              "positive_sources": 19,
+              "sources": 43
+            },
+            "false_positive_rate": 0.5,
+            "fn": 1,
+            "fp": 12,
+            "other_negatives": {
+              "false_positive_rate": 0.47619047619047616,
+              "fp": 10,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.9473684210526315,
+            "tn": 12,
+            "tp": 18,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.6976744186046512,
+              "auroc": 0.7258771929824561,
+              "birds": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 2,
+                "group_n": 2,
+                "n": 3
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.3125,
+                  "fp": 5,
+                  "n": 16
+                },
+                "bird": {
+                  "false_positive_rate": 0.6666666666666666,
+                  "fp": 2,
+                  "n": 3
+                },
+                "helicopter": {
+                  "false_positive_rate": 1.0,
+                  "fp": 5,
+                  "n": 5
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 12,
+                    "sources": 16
+                  },
+                  "bird": {
+                    "groups": 2,
+                    "sources": 3
+                  },
+                  "drone": {
+                    "groups": 2,
+                    "sources": 19
+                  },
+                  "helicopter": {
+                    "groups": 4,
+                    "sources": 5
+                  }
+                },
+                "groups": 19,
+                "negative_groups": 18,
+                "negative_sources": 24,
+                "positive_groups": 2,
+                "positive_sources": 19,
+                "sources": 43
+              },
+              "false_positive_rate": 0.5,
+              "fn": 1,
+              "fp": 12,
+              "other_negatives": {
+                "false_positive_rate": 0.47619047619047616,
+                "fp": 10,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.9473684210526315,
+              "tn": 12,
+              "tp": 18
+            }
+          }
+        },
+        "unpadded_only_exploratory": {
+          "auc": {
+            "all_folds_defined": true,
+            "per_fold": {
+              "0": {
+                "auroc": 0.7912337662337663,
+                "negative_n": 70,
+                "positive_n": 44,
+                "positive_negative_pairs": 3080
+              },
+              "1": {
+                "auroc": 0.7282608695652174,
+                "negative_n": 23,
+                "positive_n": 24,
+                "positive_negative_pairs": 552
+              },
+              "2": {
+                "auroc": 0.7258771929824561,
+                "negative_n": 24,
+                "positive_n": 19,
+                "positive_negative_pairs": 456
+              }
+            },
+            "total_within_fold_pairs": 4088,
+            "weighted_within_fold_auroc": 0.775440313111546,
+            "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+          },
+          "decisions": {
+            "accuracy": 0.7254901960784313,
+            "birds": {
+              "false_positive_rate": 0.56,
+              "fp": 14,
+              "group_n": 4,
+              "n": 25
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.28888888888888886,
+                "fp": 13,
+                "n": 45
+              },
+              "bird": {
+                "false_positive_rate": 0.56,
+                "fp": 14,
+                "n": 25
+              },
+              "helicopter": {
+                "false_positive_rate": 0.2553191489361702,
+                "fp": 12,
+                "n": 47
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 28,
+                  "sources": 45
+                },
+                "bird": {
+                  "groups": 4,
+                  "sources": 25
+                },
+                "drone": {
+                  "groups": 4,
+                  "sources": 87
+                },
+                "helicopter": {
+                  "groups": 10,
+                  "sources": 47
+                }
+              },
+              "groups": 43,
+              "negative_groups": 41,
+              "negative_sources": 117,
+              "positive_groups": 4,
+              "positive_sources": 87,
+              "sources": 204
+            },
+            "false_positive_rate": 0.3333333333333333,
+            "fn": 17,
+            "fp": 39,
+            "other_negatives": {
+              "false_positive_rate": 0.2717391304347826,
+              "fp": 25,
+              "group_n": 37,
+              "n": 92
+            },
+            "recall": 0.8045977011494253,
+            "tn": 78,
+            "tp": 70
+          },
+          "interpretation": "Fixed full-partition calibration thresholds; descriptive subgroup only, no subgroup refitting or threshold selection."
+        }
+      },
+      "central": {
+        "auc": {
+          "all_folds_defined": true,
+          "per_fold": {
+            "0": {
+              "auroc": 0.8036111111111112,
+              "negative_n": 72,
+              "positive_n": 50,
+              "positive_negative_pairs": 3600
+            },
+            "1": {
+              "auroc": 0.8647342995169082,
+              "negative_n": 23,
+              "positive_n": 27,
+              "positive_negative_pairs": 621
+            },
+            "2": {
+              "auroc": 0.8377192982456141,
+              "negative_n": 24,
+              "positive_n": 19,
+              "positive_negative_pairs": 456
+            }
+          },
+          "total_within_fold_pairs": 4677,
+          "weighted_within_fold_auroc": 0.815052384006842,
+          "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+        },
+        "decisions": {
+          "accuracy": 0.5488372093023256,
+          "birds": {
+            "false_positive_rate": 0.84,
+            "fp": 21,
+            "group_n": 4,
+            "n": 25
+          },
+          "by_negative_class": {
+            "airplane": {
+              "false_positive_rate": 0.6086956521739131,
+              "fp": 28,
+              "n": 46
+            },
+            "bird": {
+              "false_positive_rate": 0.84,
+              "fp": 21,
+              "n": 25
+            },
+            "helicopter": {
+              "false_positive_rate": 0.875,
+              "fp": 42,
+              "n": 48
+            }
+          },
+          "counts": {
+            "by_class": {
+              "airplane": {
+                "groups": 28,
+                "sources": 46
+              },
+              "bird": {
+                "groups": 4,
+                "sources": 25
+              },
+              "drone": {
+                "groups": 4,
+                "sources": 96
+              },
+              "helicopter": {
+                "groups": 10,
+                "sources": 48
+              }
+            },
+            "groups": 43,
+            "negative_groups": 41,
+            "negative_sources": 119,
+            "positive_groups": 4,
+            "positive_sources": 96,
+            "sources": 215
+          },
+          "false_positive_rate": 0.7647058823529411,
+          "fn": 6,
+          "fp": 91,
+          "other_negatives": {
+            "false_positive_rate": 0.7446808510638298,
+            "fp": 70,
+            "group_n": 37,
+            "n": 94
+          },
+          "recall": 0.9375,
+          "tn": 28,
+          "tp": 90
+        },
+        "per_fold": {
+          "0": {
+            "accuracy": 0.4180327868852459,
+            "auroc": 0.8036111111111112,
+            "birds": {
+              "false_positive_rate": 1.0,
+              "fp": 20,
+              "group_n": 1,
+              "n": 20
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.9333333333333333,
+                "fp": 14,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "n": 20
+              },
+              "helicopter": {
+                "false_positive_rate": 0.972972972972973,
+                "fp": 36,
+                "n": 37
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 5,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 20
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 50
+                },
+                "helicopter": {
+                  "groups": 1,
+                  "sources": 37
+                }
+              },
+              "groups": 7,
+              "negative_groups": 6,
+              "negative_sources": 72,
+              "positive_groups": 1,
+              "positive_sources": 50,
+              "sources": 122
+            },
+            "false_positive_rate": 0.9722222222222222,
+            "fn": 1,
+            "fp": 70,
+            "other_negatives": {
+              "false_positive_rate": 0.9615384615384616,
+              "fp": 50,
+              "group_n": 5,
+              "n": 52
+            },
+            "recall": 0.98,
+            "tn": 2,
+            "tp": 49,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.38596491228070173,
+              "auroc": 0.7996753246753247,
+              "birds": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "group_n": 1,
+                "n": 20
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 1.0,
+                  "fp": 14,
+                  "n": 14
+                },
+                "bird": {
+                  "false_positive_rate": 1.0,
+                  "fp": 20,
+                  "n": 20
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.9722222222222222,
+                  "fp": 35,
+                  "n": 36
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 5,
+                    "sources": 14
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 20
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 44
+                  },
+                  "helicopter": {
+                    "groups": 1,
+                    "sources": 36
+                  }
+                },
+                "groups": 7,
+                "negative_groups": 6,
+                "negative_sources": 70,
+                "positive_groups": 1,
+                "positive_sources": 44,
+                "sources": 114
+              },
+              "false_positive_rate": 0.9857142857142858,
+              "fn": 1,
+              "fp": 69,
+              "other_negatives": {
+                "false_positive_rate": 0.98,
+                "fp": 49,
+                "group_n": 5,
+                "n": 50
+              },
+              "recall": 0.9772727272727273,
+              "tn": 1,
+              "tp": 43
+            }
+          },
+          "1": {
+            "accuracy": 0.78,
+            "auroc": 0.8647342995169082,
+            "birds": {
+              "false_positive_rate": 0.0,
+              "fp": 0,
+              "group_n": 1,
+              "n": 2
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 5,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "n": 2
+              },
+              "helicopter": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 2,
+                "n": 6
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 11,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 2
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 27
+                },
+                "helicopter": {
+                  "groups": 5,
+                  "sources": 6
+                }
+              },
+              "groups": 17,
+              "negative_groups": 17,
+              "negative_sources": 23,
+              "positive_groups": 1,
+              "positive_sources": 27,
+              "sources": 50
+            },
+            "false_positive_rate": 0.30434782608695654,
+            "fn": 4,
+            "fp": 7,
+            "other_negatives": {
+              "false_positive_rate": 0.3333333333333333,
+              "fp": 7,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.8518518518518519,
+            "tn": 16,
+            "tp": 23,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.7659574468085106,
+              "auroc": 0.8623188405797102,
+              "birds": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "group_n": 1,
+                "n": 2
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 5,
+                  "n": 15
+                },
+                "bird": {
+                  "false_positive_rate": 0.0,
+                  "fp": 0,
+                  "n": 2
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 2,
+                  "n": 6
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 11,
+                    "sources": 15
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 2
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 24
+                  },
+                  "helicopter": {
+                    "groups": 5,
+                    "sources": 6
+                  }
+                },
+                "groups": 17,
+                "negative_groups": 17,
+                "negative_sources": 23,
+                "positive_groups": 1,
+                "positive_sources": 24,
+                "sources": 47
+              },
+              "false_positive_rate": 0.30434782608695654,
+              "fn": 4,
+              "fp": 7,
+              "other_negatives": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 7,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.8333333333333334,
+              "tn": 16,
+              "tp": 20
+            }
+          },
+          "2": {
+            "accuracy": 0.6511627906976745,
+            "auroc": 0.8377192982456141,
+            "birds": {
+              "false_positive_rate": 0.3333333333333333,
+              "fp": 1,
+              "group_n": 2,
+              "n": 3
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.5625,
+                "fp": 9,
+                "n": 16
+              },
+              "bird": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 1,
+                "n": 3
+              },
+              "helicopter": {
+                "false_positive_rate": 0.8,
+                "fp": 4,
+                "n": 5
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 12,
+                  "sources": 16
+                },
+                "bird": {
+                  "groups": 2,
+                  "sources": 3
+                },
+                "drone": {
+                  "groups": 2,
+                  "sources": 19
+                },
+                "helicopter": {
+                  "groups": 4,
+                  "sources": 5
+                }
+              },
+              "groups": 19,
+              "negative_groups": 18,
+              "negative_sources": 24,
+              "positive_groups": 2,
+              "positive_sources": 19,
+              "sources": 43
+            },
+            "false_positive_rate": 0.5833333333333334,
+            "fn": 1,
+            "fp": 14,
+            "other_negatives": {
+              "false_positive_rate": 0.6190476190476191,
+              "fp": 13,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.9473684210526315,
+            "tn": 10,
+            "tp": 18,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.6511627906976745,
+              "auroc": 0.8377192982456141,
+              "birds": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 1,
+                "group_n": 2,
+                "n": 3
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.5625,
+                  "fp": 9,
+                  "n": 16
+                },
+                "bird": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 1,
+                  "n": 3
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.8,
+                  "fp": 4,
+                  "n": 5
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 12,
+                    "sources": 16
+                  },
+                  "bird": {
+                    "groups": 2,
+                    "sources": 3
+                  },
+                  "drone": {
+                    "groups": 2,
+                    "sources": 19
+                  },
+                  "helicopter": {
+                    "groups": 4,
+                    "sources": 5
+                  }
+                },
+                "groups": 19,
+                "negative_groups": 18,
+                "negative_sources": 24,
+                "positive_groups": 2,
+                "positive_sources": 19,
+                "sources": 43
+              },
+              "false_positive_rate": 0.5833333333333334,
+              "fn": 1,
+              "fp": 14,
+              "other_negatives": {
+                "false_positive_rate": 0.6190476190476191,
+                "fp": 13,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.9473684210526315,
+              "tn": 10,
+              "tp": 18
+            }
+          }
+        },
+        "unpadded_only_exploratory": {
+          "auc": {
+            "all_folds_defined": true,
+            "per_fold": {
+              "0": {
+                "auroc": 0.7996753246753247,
+                "negative_n": 70,
+                "positive_n": 44,
+                "positive_negative_pairs": 3080
+              },
+              "1": {
+                "auroc": 0.8623188405797102,
+                "negative_n": 23,
+                "positive_n": 24,
+                "positive_negative_pairs": 552
+              },
+              "2": {
+                "auroc": 0.8377192982456141,
+                "negative_n": 24,
+                "positive_n": 19,
+                "positive_negative_pairs": 456
+              }
+            },
+            "total_within_fold_pairs": 4088,
+            "weighted_within_fold_auroc": 0.8123776908023483,
+            "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+          },
+          "decisions": {
+            "accuracy": 0.5294117647058824,
+            "birds": {
+              "false_positive_rate": 0.84,
+              "fp": 21,
+              "group_n": 4,
+              "n": 25
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.6222222222222222,
+                "fp": 28,
+                "n": 45
+              },
+              "bird": {
+                "false_positive_rate": 0.84,
+                "fp": 21,
+                "n": 25
+              },
+              "helicopter": {
+                "false_positive_rate": 0.8723404255319149,
+                "fp": 41,
+                "n": 47
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 28,
+                  "sources": 45
+                },
+                "bird": {
+                  "groups": 4,
+                  "sources": 25
+                },
+                "drone": {
+                  "groups": 4,
+                  "sources": 87
+                },
+                "helicopter": {
+                  "groups": 10,
+                  "sources": 47
+                }
+              },
+              "groups": 43,
+              "negative_groups": 41,
+              "negative_sources": 117,
+              "positive_groups": 4,
+              "positive_sources": 87,
+              "sources": 204
+            },
+            "false_positive_rate": 0.7692307692307693,
+            "fn": 6,
+            "fp": 90,
+            "other_negatives": {
+              "false_positive_rate": 0.75,
+              "fp": 69,
+              "group_n": 37,
+              "n": 92
+            },
+            "recall": 0.9310344827586207,
+            "tn": 27,
+            "tp": 81
+          },
+          "interpretation": "Fixed full-partition calibration thresholds; descriptive subgroup only, no subgroup refitting or threshold selection."
+        }
+      },
+      "full": {
+        "auc": {
+          "all_folds_defined": true,
+          "per_fold": {
+            "0": {
+              "auroc": 0.8986111111111111,
+              "negative_n": 72,
+              "positive_n": 50,
+              "positive_negative_pairs": 3600
+            },
+            "1": {
+              "auroc": 0.8840579710144928,
+              "negative_n": 23,
+              "positive_n": 27,
+              "positive_negative_pairs": 621
+            },
+            "2": {
+              "auroc": 0.75,
+              "negative_n": 24,
+              "positive_n": 19,
+              "positive_negative_pairs": 456
+            }
+          },
+          "total_within_fold_pairs": 4677,
+          "weighted_within_fold_auroc": 0.8821894376737225,
+          "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+        },
+        "decisions": {
+          "accuracy": 0.5720930232558139,
+          "birds": {
+            "false_positive_rate": 0.8,
+            "fp": 20,
+            "group_n": 4,
+            "n": 25
+          },
+          "by_negative_class": {
+            "airplane": {
+              "false_positive_rate": 0.5434782608695652,
+              "fp": 25,
+              "n": 46
+            },
+            "bird": {
+              "false_positive_rate": 0.8,
+              "fp": 20,
+              "n": 25
+            },
+            "helicopter": {
+              "false_positive_rate": 0.8541666666666666,
+              "fp": 41,
+              "n": 48
+            }
+          },
+          "counts": {
+            "by_class": {
+              "airplane": {
+                "groups": 28,
+                "sources": 46
+              },
+              "bird": {
+                "groups": 4,
+                "sources": 25
+              },
+              "drone": {
+                "groups": 4,
+                "sources": 96
+              },
+              "helicopter": {
+                "groups": 10,
+                "sources": 48
+              }
+            },
+            "groups": 43,
+            "negative_groups": 41,
+            "negative_sources": 119,
+            "positive_groups": 4,
+            "positive_sources": 96,
+            "sources": 215
+          },
+          "false_positive_rate": 0.7226890756302521,
+          "fn": 6,
+          "fp": 86,
+          "other_negatives": {
+            "false_positive_rate": 0.7021276595744681,
+            "fp": 66,
+            "group_n": 37,
+            "n": 94
+          },
+          "recall": 0.9375,
+          "tn": 33,
+          "tp": 90
+        },
+        "per_fold": {
+          "0": {
+            "accuracy": 0.45901639344262296,
+            "auroc": 0.8986111111111111,
+            "birds": {
+              "false_positive_rate": 1.0,
+              "fp": 20,
+              "group_n": 1,
+              "n": 20
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.8,
+                "fp": 12,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "n": 20
+              },
+              "helicopter": {
+                "false_positive_rate": 0.918918918918919,
+                "fp": 34,
+                "n": 37
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 5,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 20
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 50
+                },
+                "helicopter": {
+                  "groups": 1,
+                  "sources": 37
+                }
+              },
+              "groups": 7,
+              "negative_groups": 6,
+              "negative_sources": 72,
+              "positive_groups": 1,
+              "positive_sources": 50,
+              "sources": 122
+            },
+            "false_positive_rate": 0.9166666666666666,
+            "fn": 0,
+            "fp": 66,
+            "other_negatives": {
+              "false_positive_rate": 0.8846153846153846,
+              "fp": 46,
+              "group_n": 5,
+              "n": 52
+            },
+            "recall": 1.0,
+            "tn": 6,
+            "tp": 50,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.42105263157894735,
+              "auroc": 0.8990259740259741,
+              "birds": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "group_n": 1,
+                "n": 20
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.8571428571428571,
+                  "fp": 12,
+                  "n": 14
+                },
+                "bird": {
+                  "false_positive_rate": 1.0,
+                  "fp": 20,
+                  "n": 20
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.9444444444444444,
+                  "fp": 34,
+                  "n": 36
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 5,
+                    "sources": 14
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 20
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 44
+                  },
+                  "helicopter": {
+                    "groups": 1,
+                    "sources": 36
+                  }
+                },
+                "groups": 7,
+                "negative_groups": 6,
+                "negative_sources": 70,
+                "positive_groups": 1,
+                "positive_sources": 44,
+                "sources": 114
+              },
+              "false_positive_rate": 0.9428571428571428,
+              "fn": 0,
+              "fp": 66,
+              "other_negatives": {
+                "false_positive_rate": 0.92,
+                "fp": 46,
+                "group_n": 5,
+                "n": 50
+              },
+              "recall": 1.0,
+              "tn": 4,
+              "tp": 44
+            }
+          },
+          "1": {
+            "accuracy": 0.74,
+            "auroc": 0.8840579710144928,
+            "birds": {
+              "false_positive_rate": 0.0,
+              "fp": 0,
+              "group_n": 1,
+              "n": 2
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.5333333333333333,
+                "fp": 8,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "n": 2
+              },
+              "helicopter": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 4,
+                "n": 6
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 11,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 2
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 27
+                },
+                "helicopter": {
+                  "groups": 5,
+                  "sources": 6
+                }
+              },
+              "groups": 17,
+              "negative_groups": 17,
+              "negative_sources": 23,
+              "positive_groups": 1,
+              "positive_sources": 27,
+              "sources": 50
+            },
+            "false_positive_rate": 0.5217391304347826,
+            "fn": 1,
+            "fp": 12,
+            "other_negatives": {
+              "false_positive_rate": 0.5714285714285714,
+              "fp": 12,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.9629629629629629,
+            "tn": 11,
+            "tp": 26,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.723404255319149,
+              "auroc": 0.8804347826086957,
+              "birds": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "group_n": 1,
+                "n": 2
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.5333333333333333,
+                  "fp": 8,
+                  "n": 15
+                },
+                "bird": {
+                  "false_positive_rate": 0.0,
+                  "fp": 0,
+                  "n": 2
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.6666666666666666,
+                  "fp": 4,
+                  "n": 6
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 11,
+                    "sources": 15
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 2
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 24
+                  },
+                  "helicopter": {
+                    "groups": 5,
+                    "sources": 6
+                  }
+                },
+                "groups": 17,
+                "negative_groups": 17,
+                "negative_sources": 23,
+                "positive_groups": 1,
+                "positive_sources": 24,
+                "sources": 47
+              },
+              "false_positive_rate": 0.5217391304347826,
+              "fn": 1,
+              "fp": 12,
+              "other_negatives": {
+                "false_positive_rate": 0.5714285714285714,
+                "fp": 12,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.9583333333333334,
+              "tn": 11,
+              "tp": 23
+            }
+          },
+          "2": {
+            "accuracy": 0.6976744186046512,
+            "auroc": 0.75,
+            "birds": {
+              "false_positive_rate": 0.0,
+              "fp": 0,
+              "group_n": 2,
+              "n": 3
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.3125,
+                "fp": 5,
+                "n": 16
+              },
+              "bird": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "n": 3
+              },
+              "helicopter": {
+                "false_positive_rate": 0.6,
+                "fp": 3,
+                "n": 5
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 12,
+                  "sources": 16
+                },
+                "bird": {
+                  "groups": 2,
+                  "sources": 3
+                },
+                "drone": {
+                  "groups": 2,
+                  "sources": 19
+                },
+                "helicopter": {
+                  "groups": 4,
+                  "sources": 5
+                }
+              },
+              "groups": 19,
+              "negative_groups": 18,
+              "negative_sources": 24,
+              "positive_groups": 2,
+              "positive_sources": 19,
+              "sources": 43
+            },
+            "false_positive_rate": 0.3333333333333333,
+            "fn": 5,
+            "fp": 8,
+            "other_negatives": {
+              "false_positive_rate": 0.38095238095238093,
+              "fp": 8,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.7368421052631579,
+            "tn": 16,
+            "tp": 14,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.6976744186046512,
+              "auroc": 0.75,
+              "birds": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "group_n": 2,
+                "n": 3
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.3125,
+                  "fp": 5,
+                  "n": 16
+                },
+                "bird": {
+                  "false_positive_rate": 0.0,
+                  "fp": 0,
+                  "n": 3
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.6,
+                  "fp": 3,
+                  "n": 5
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 12,
+                    "sources": 16
+                  },
+                  "bird": {
+                    "groups": 2,
+                    "sources": 3
+                  },
+                  "drone": {
+                    "groups": 2,
+                    "sources": 19
+                  },
+                  "helicopter": {
+                    "groups": 4,
+                    "sources": 5
+                  }
+                },
+                "groups": 19,
+                "negative_groups": 18,
+                "negative_sources": 24,
+                "positive_groups": 2,
+                "positive_sources": 19,
+                "sources": 43
+              },
+              "false_positive_rate": 0.3333333333333333,
+              "fn": 5,
+              "fp": 8,
+              "other_negatives": {
+                "false_positive_rate": 0.38095238095238093,
+                "fp": 8,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.7368421052631579,
+              "tn": 16,
+              "tp": 14
+            }
+          }
+        },
+        "unpadded_only_exploratory": {
+          "auc": {
+            "all_folds_defined": true,
+            "per_fold": {
+              "0": {
+                "auroc": 0.8990259740259741,
+                "negative_n": 70,
+                "positive_n": 44,
+                "positive_negative_pairs": 3080
+              },
+              "1": {
+                "auroc": 0.8804347826086957,
+                "negative_n": 23,
+                "positive_n": 24,
+                "positive_negative_pairs": 552
+              },
+              "2": {
+                "auroc": 0.75,
+                "negative_n": 24,
+                "positive_n": 19,
+                "positive_negative_pairs": 456
+              }
+            },
+            "total_within_fold_pairs": 4088,
+            "weighted_within_fold_auroc": 0.8798923679060665,
+            "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+          },
+          "decisions": {
+            "accuracy": 0.5490196078431373,
+            "birds": {
+              "false_positive_rate": 0.8,
+              "fp": 20,
+              "group_n": 4,
+              "n": 25
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.5555555555555556,
+                "fp": 25,
+                "n": 45
+              },
+              "bird": {
+                "false_positive_rate": 0.8,
+                "fp": 20,
+                "n": 25
+              },
+              "helicopter": {
+                "false_positive_rate": 0.8723404255319149,
+                "fp": 41,
+                "n": 47
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 28,
+                  "sources": 45
+                },
+                "bird": {
+                  "groups": 4,
+                  "sources": 25
+                },
+                "drone": {
+                  "groups": 4,
+                  "sources": 87
+                },
+                "helicopter": {
+                  "groups": 10,
+                  "sources": 47
+                }
+              },
+              "groups": 43,
+              "negative_groups": 41,
+              "negative_sources": 117,
+              "positive_groups": 4,
+              "positive_sources": 87,
+              "sources": 204
+            },
+            "false_positive_rate": 0.7350427350427351,
+            "fn": 6,
+            "fp": 86,
+            "other_negatives": {
+              "false_positive_rate": 0.717391304347826,
+              "fp": 66,
+              "group_n": 37,
+              "n": 92
+            },
+            "recall": 0.9310344827586207,
+            "tn": 31,
+            "tp": 81
+          },
+          "interpretation": "Fixed full-partition calibration thresholds; descriptive subgroup only, no subgroup refitting or threshold selection."
+        }
+      }
+    },
+    "29": {
+      "border": {
+        "auc": {
+          "all_folds_defined": true,
+          "per_fold": {
+            "0": {
+              "auroc": 0.8097222222222222,
+              "negative_n": 72,
+              "positive_n": 50,
+              "positive_negative_pairs": 3600
+            },
+            "1": {
+              "auroc": 0.6731078904991948,
+              "negative_n": 23,
+              "positive_n": 27,
+              "positive_negative_pairs": 621
+            },
+            "2": {
+              "auroc": 0.7214912280701754,
+              "negative_n": 24,
+              "positive_n": 19,
+              "positive_negative_pairs": 456
+            }
+          },
+          "total_within_fold_pairs": 4677,
+          "weighted_within_fold_auroc": 0.782980543083173,
+          "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+        },
+        "decisions": {
+          "accuracy": 0.7116279069767442,
+          "birds": {
+            "false_positive_rate": 0.6,
+            "fp": 15,
+            "group_n": 4,
+            "n": 25
+          },
+          "by_negative_class": {
+            "airplane": {
+              "false_positive_rate": 0.43478260869565216,
+              "fp": 20,
+              "n": 46
+            },
+            "bird": {
+              "false_positive_rate": 0.6,
+              "fp": 15,
+              "n": 25
+            },
+            "helicopter": {
+              "false_positive_rate": 0.25,
+              "fp": 12,
+              "n": 48
+            }
+          },
+          "counts": {
+            "by_class": {
+              "airplane": {
+                "groups": 28,
+                "sources": 46
+              },
+              "bird": {
+                "groups": 4,
+                "sources": 25
+              },
+              "drone": {
+                "groups": 4,
+                "sources": 96
+              },
+              "helicopter": {
+                "groups": 10,
+                "sources": 48
+              }
+            },
+            "groups": 43,
+            "negative_groups": 41,
+            "negative_sources": 119,
+            "positive_groups": 4,
+            "positive_sources": 96,
+            "sources": 215
+          },
+          "false_positive_rate": 0.3949579831932773,
+          "fn": 15,
+          "fp": 47,
+          "other_negatives": {
+            "false_positive_rate": 0.3404255319148936,
+            "fp": 32,
+            "group_n": 37,
+            "n": 94
+          },
+          "recall": 0.84375,
+          "tn": 72,
+          "tp": 81
+        },
+        "per_fold": {
+          "0": {
+            "accuracy": 0.7704918032786885,
+            "auroc": 0.8097222222222222,
+            "birds": {
+              "false_positive_rate": 0.55,
+              "fp": 11,
+              "group_n": 1,
+              "n": 20
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.26666666666666666,
+                "fp": 4,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 0.55,
+                "fp": 11,
+                "n": 20
+              },
+              "helicopter": {
+                "false_positive_rate": 0.10810810810810811,
+                "fp": 4,
+                "n": 37
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 5,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 20
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 50
+                },
+                "helicopter": {
+                  "groups": 1,
+                  "sources": 37
+                }
+              },
+              "groups": 7,
+              "negative_groups": 6,
+              "negative_sources": 72,
+              "positive_groups": 1,
+              "positive_sources": 50,
+              "sources": 122
+            },
+            "false_positive_rate": 0.2638888888888889,
+            "fn": 9,
+            "fp": 19,
+            "other_negatives": {
+              "false_positive_rate": 0.15384615384615385,
+              "fp": 8,
+              "group_n": 5,
+              "n": 52
+            },
+            "recall": 0.82,
+            "tn": 53,
+            "tp": 41,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.7543859649122807,
+              "auroc": 0.7922077922077922,
+              "birds": {
+                "false_positive_rate": 0.55,
+                "fp": 11,
+                "group_n": 1,
+                "n": 20
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.2857142857142857,
+                  "fp": 4,
+                  "n": 14
+                },
+                "bird": {
+                  "false_positive_rate": 0.55,
+                  "fp": 11,
+                  "n": 20
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.1111111111111111,
+                  "fp": 4,
+                  "n": 36
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 5,
+                    "sources": 14
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 20
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 44
+                  },
+                  "helicopter": {
+                    "groups": 1,
+                    "sources": 36
+                  }
+                },
+                "groups": 7,
+                "negative_groups": 6,
+                "negative_sources": 70,
+                "positive_groups": 1,
+                "positive_sources": 44,
+                "sources": 114
+              },
+              "false_positive_rate": 0.2714285714285714,
+              "fn": 9,
+              "fp": 19,
+              "other_negatives": {
+                "false_positive_rate": 0.16,
+                "fp": 8,
+                "group_n": 5,
+                "n": 50
+              },
+              "recall": 0.7954545454545454,
+              "tn": 51,
+              "tp": 35
+            }
+          },
+          "1": {
+            "accuracy": 0.64,
+            "auroc": 0.6731078904991948,
+            "birds": {
+              "false_positive_rate": 1.0,
+              "fp": 2,
+              "group_n": 1,
+              "n": 2
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.4666666666666667,
+                "fp": 7,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 1.0,
+                "fp": 2,
+                "n": 2
+              },
+              "helicopter": {
+                "false_positive_rate": 0.5,
+                "fp": 3,
+                "n": 6
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 11,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 2
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 27
+                },
+                "helicopter": {
+                  "groups": 5,
+                  "sources": 6
+                }
+              },
+              "groups": 17,
+              "negative_groups": 17,
+              "negative_sources": 23,
+              "positive_groups": 1,
+              "positive_sources": 27,
+              "sources": 50
+            },
+            "false_positive_rate": 0.5217391304347826,
+            "fn": 6,
+            "fp": 12,
+            "other_negatives": {
+              "false_positive_rate": 0.47619047619047616,
+              "fp": 10,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.7777777777777778,
+            "tn": 11,
+            "tp": 21,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.6382978723404256,
+              "auroc": 0.6829710144927537,
+              "birds": {
+                "false_positive_rate": 1.0,
+                "fp": 2,
+                "group_n": 1,
+                "n": 2
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.4666666666666667,
+                  "fp": 7,
+                  "n": 15
+                },
+                "bird": {
+                  "false_positive_rate": 1.0,
+                  "fp": 2,
+                  "n": 2
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.5,
+                  "fp": 3,
+                  "n": 6
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 11,
+                    "sources": 15
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 2
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 24
+                  },
+                  "helicopter": {
+                    "groups": 5,
+                    "sources": 6
+                  }
+                },
+                "groups": 17,
+                "negative_groups": 17,
+                "negative_sources": 23,
+                "positive_groups": 1,
+                "positive_sources": 24,
+                "sources": 47
+              },
+              "false_positive_rate": 0.5217391304347826,
+              "fn": 5,
+              "fp": 12,
+              "other_negatives": {
+                "false_positive_rate": 0.47619047619047616,
+                "fp": 10,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.7916666666666666,
+              "tn": 11,
+              "tp": 19
+            }
+          },
+          "2": {
+            "accuracy": 0.627906976744186,
+            "auroc": 0.7214912280701754,
+            "birds": {
+              "false_positive_rate": 0.6666666666666666,
+              "fp": 2,
+              "group_n": 2,
+              "n": 3
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.5625,
+                "fp": 9,
+                "n": 16
+              },
+              "bird": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 2,
+                "n": 3
+              },
+              "helicopter": {
+                "false_positive_rate": 1.0,
+                "fp": 5,
+                "n": 5
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 12,
+                  "sources": 16
+                },
+                "bird": {
+                  "groups": 2,
+                  "sources": 3
+                },
+                "drone": {
+                  "groups": 2,
+                  "sources": 19
+                },
+                "helicopter": {
+                  "groups": 4,
+                  "sources": 5
+                }
+              },
+              "groups": 19,
+              "negative_groups": 18,
+              "negative_sources": 24,
+              "positive_groups": 2,
+              "positive_sources": 19,
+              "sources": 43
+            },
+            "false_positive_rate": 0.6666666666666666,
+            "fn": 0,
+            "fp": 16,
+            "other_negatives": {
+              "false_positive_rate": 0.6666666666666666,
+              "fp": 14,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 1.0,
+            "tn": 8,
+            "tp": 19,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.627906976744186,
+              "auroc": 0.7214912280701754,
+              "birds": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 2,
+                "group_n": 2,
+                "n": 3
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.5625,
+                  "fp": 9,
+                  "n": 16
+                },
+                "bird": {
+                  "false_positive_rate": 0.6666666666666666,
+                  "fp": 2,
+                  "n": 3
+                },
+                "helicopter": {
+                  "false_positive_rate": 1.0,
+                  "fp": 5,
+                  "n": 5
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 12,
+                    "sources": 16
+                  },
+                  "bird": {
+                    "groups": 2,
+                    "sources": 3
+                  },
+                  "drone": {
+                    "groups": 2,
+                    "sources": 19
+                  },
+                  "helicopter": {
+                    "groups": 4,
+                    "sources": 5
+                  }
+                },
+                "groups": 19,
+                "negative_groups": 18,
+                "negative_sources": 24,
+                "positive_groups": 2,
+                "positive_sources": 19,
+                "sources": 43
+              },
+              "false_positive_rate": 0.6666666666666666,
+              "fn": 0,
+              "fp": 16,
+              "other_negatives": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 14,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 1.0,
+              "tn": 8,
+              "tp": 19
+            }
+          }
+        },
+        "unpadded_only_exploratory": {
+          "auc": {
+            "all_folds_defined": true,
+            "per_fold": {
+              "0": {
+                "auroc": 0.7922077922077922,
+                "negative_n": 70,
+                "positive_n": 44,
+                "positive_negative_pairs": 3080
+              },
+              "1": {
+                "auroc": 0.6829710144927537,
+                "negative_n": 23,
+                "positive_n": 24,
+                "positive_negative_pairs": 552
+              },
+              "2": {
+                "auroc": 0.7214912280701754,
+                "negative_n": 24,
+                "positive_n": 19,
+                "positive_negative_pairs": 456
+              }
+            },
+            "total_within_fold_pairs": 4088,
+            "weighted_within_fold_auroc": 0.7695694716242661,
+            "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+          },
+          "decisions": {
+            "accuracy": 0.7009803921568627,
+            "birds": {
+              "false_positive_rate": 0.6,
+              "fp": 15,
+              "group_n": 4,
+              "n": 25
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.4444444444444444,
+                "fp": 20,
+                "n": 45
+              },
+              "bird": {
+                "false_positive_rate": 0.6,
+                "fp": 15,
+                "n": 25
+              },
+              "helicopter": {
+                "false_positive_rate": 0.2553191489361702,
+                "fp": 12,
+                "n": 47
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 28,
+                  "sources": 45
+                },
+                "bird": {
+                  "groups": 4,
+                  "sources": 25
+                },
+                "drone": {
+                  "groups": 4,
+                  "sources": 87
+                },
+                "helicopter": {
+                  "groups": 10,
+                  "sources": 47
+                }
+              },
+              "groups": 43,
+              "negative_groups": 41,
+              "negative_sources": 117,
+              "positive_groups": 4,
+              "positive_sources": 87,
+              "sources": 204
+            },
+            "false_positive_rate": 0.4017094017094017,
+            "fn": 14,
+            "fp": 47,
+            "other_negatives": {
+              "false_positive_rate": 0.34782608695652173,
+              "fp": 32,
+              "group_n": 37,
+              "n": 92
+            },
+            "recall": 0.8390804597701149,
+            "tn": 70,
+            "tp": 73
+          },
+          "interpretation": "Fixed full-partition calibration thresholds; descriptive subgroup only, no subgroup refitting or threshold selection."
+        }
+      },
+      "central": {
+        "auc": {
+          "all_folds_defined": true,
+          "per_fold": {
+            "0": {
+              "auroc": 0.785,
+              "negative_n": 72,
+              "positive_n": 50,
+              "positive_negative_pairs": 3600
+            },
+            "1": {
+              "auroc": 0.856682769726248,
+              "negative_n": 23,
+              "positive_n": 27,
+              "positive_negative_pairs": 621
+            },
+            "2": {
+              "auroc": 0.8508771929824561,
+              "negative_n": 24,
+              "positive_n": 19,
+              "positive_negative_pairs": 456
+            }
+          },
+          "total_within_fold_pairs": 4677,
+          "weighted_within_fold_auroc": 0.8009407740004276,
+          "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+        },
+        "decisions": {
+          "accuracy": 0.5441860465116279,
+          "birds": {
+            "false_positive_rate": 0.84,
+            "fp": 21,
+            "group_n": 4,
+            "n": 25
+          },
+          "by_negative_class": {
+            "airplane": {
+              "false_positive_rate": 0.6304347826086957,
+              "fp": 29,
+              "n": 46
+            },
+            "bird": {
+              "false_positive_rate": 0.84,
+              "fp": 21,
+              "n": 25
+            },
+            "helicopter": {
+              "false_positive_rate": 0.8333333333333334,
+              "fp": 40,
+              "n": 48
+            }
+          },
+          "counts": {
+            "by_class": {
+              "airplane": {
+                "groups": 28,
+                "sources": 46
+              },
+              "bird": {
+                "groups": 4,
+                "sources": 25
+              },
+              "drone": {
+                "groups": 4,
+                "sources": 96
+              },
+              "helicopter": {
+                "groups": 10,
+                "sources": 48
+              }
+            },
+            "groups": 43,
+            "negative_groups": 41,
+            "negative_sources": 119,
+            "positive_groups": 4,
+            "positive_sources": 96,
+            "sources": 215
+          },
+          "false_positive_rate": 0.7563025210084033,
+          "fn": 8,
+          "fp": 90,
+          "other_negatives": {
+            "false_positive_rate": 0.7340425531914894,
+            "fp": 69,
+            "group_n": 37,
+            "n": 94
+          },
+          "recall": 0.9166666666666666,
+          "tn": 29,
+          "tp": 88
+        },
+        "per_fold": {
+          "0": {
+            "accuracy": 0.4180327868852459,
+            "auroc": 0.785,
+            "birds": {
+              "false_positive_rate": 1.0,
+              "fp": 20,
+              "group_n": 1,
+              "n": 20
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.9333333333333333,
+                "fp": 14,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "n": 20
+              },
+              "helicopter": {
+                "false_positive_rate": 0.972972972972973,
+                "fp": 36,
+                "n": 37
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 5,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 20
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 50
+                },
+                "helicopter": {
+                  "groups": 1,
+                  "sources": 37
+                }
+              },
+              "groups": 7,
+              "negative_groups": 6,
+              "negative_sources": 72,
+              "positive_groups": 1,
+              "positive_sources": 50,
+              "sources": 122
+            },
+            "false_positive_rate": 0.9722222222222222,
+            "fn": 1,
+            "fp": 70,
+            "other_negatives": {
+              "false_positive_rate": 0.9615384615384616,
+              "fp": 50,
+              "group_n": 5,
+              "n": 52
+            },
+            "recall": 0.98,
+            "tn": 2,
+            "tp": 49,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.38596491228070173,
+              "auroc": 0.7792207792207793,
+              "birds": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "group_n": 1,
+                "n": 20
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 1.0,
+                  "fp": 14,
+                  "n": 14
+                },
+                "bird": {
+                  "false_positive_rate": 1.0,
+                  "fp": 20,
+                  "n": 20
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.9722222222222222,
+                  "fp": 35,
+                  "n": 36
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 5,
+                    "sources": 14
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 20
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 44
+                  },
+                  "helicopter": {
+                    "groups": 1,
+                    "sources": 36
+                  }
+                },
+                "groups": 7,
+                "negative_groups": 6,
+                "negative_sources": 70,
+                "positive_groups": 1,
+                "positive_sources": 44,
+                "sources": 114
+              },
+              "false_positive_rate": 0.9857142857142858,
+              "fn": 1,
+              "fp": 69,
+              "other_negatives": {
+                "false_positive_rate": 0.98,
+                "fp": 49,
+                "group_n": 5,
+                "n": 50
+              },
+              "recall": 0.9772727272727273,
+              "tn": 1,
+              "tp": 43
+            }
+          },
+          "1": {
+            "accuracy": 0.8,
+            "auroc": 0.856682769726248,
+            "birds": {
+              "false_positive_rate": 0.0,
+              "fp": 0,
+              "group_n": 1,
+              "n": 2
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 5,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "n": 2
+              },
+              "helicopter": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "n": 6
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 11,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 2
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 27
+                },
+                "helicopter": {
+                  "groups": 5,
+                  "sources": 6
+                }
+              },
+              "groups": 17,
+              "negative_groups": 17,
+              "negative_sources": 23,
+              "positive_groups": 1,
+              "positive_sources": 27,
+              "sources": 50
+            },
+            "false_positive_rate": 0.21739130434782608,
+            "fn": 5,
+            "fp": 5,
+            "other_negatives": {
+              "false_positive_rate": 0.23809523809523808,
+              "fp": 5,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.8148148148148148,
+            "tn": 18,
+            "tp": 22,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.7872340425531915,
+              "auroc": 0.855072463768116,
+              "birds": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "group_n": 1,
+                "n": 2
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 5,
+                  "n": 15
+                },
+                "bird": {
+                  "false_positive_rate": 0.0,
+                  "fp": 0,
+                  "n": 2
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.0,
+                  "fp": 0,
+                  "n": 6
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 11,
+                    "sources": 15
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 2
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 24
+                  },
+                  "helicopter": {
+                    "groups": 5,
+                    "sources": 6
+                  }
+                },
+                "groups": 17,
+                "negative_groups": 17,
+                "negative_sources": 23,
+                "positive_groups": 1,
+                "positive_sources": 24,
+                "sources": 47
+              },
+              "false_positive_rate": 0.21739130434782608,
+              "fn": 5,
+              "fp": 5,
+              "other_negatives": {
+                "false_positive_rate": 0.23809523809523808,
+                "fp": 5,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.7916666666666666,
+              "tn": 18,
+              "tp": 19
+            }
+          },
+          "2": {
+            "accuracy": 0.6046511627906976,
+            "auroc": 0.8508771929824561,
+            "birds": {
+              "false_positive_rate": 0.3333333333333333,
+              "fp": 1,
+              "group_n": 2,
+              "n": 3
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.625,
+                "fp": 10,
+                "n": 16
+              },
+              "bird": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 1,
+                "n": 3
+              },
+              "helicopter": {
+                "false_positive_rate": 0.8,
+                "fp": 4,
+                "n": 5
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 12,
+                  "sources": 16
+                },
+                "bird": {
+                  "groups": 2,
+                  "sources": 3
+                },
+                "drone": {
+                  "groups": 2,
+                  "sources": 19
+                },
+                "helicopter": {
+                  "groups": 4,
+                  "sources": 5
+                }
+              },
+              "groups": 19,
+              "negative_groups": 18,
+              "negative_sources": 24,
+              "positive_groups": 2,
+              "positive_sources": 19,
+              "sources": 43
+            },
+            "false_positive_rate": 0.625,
+            "fn": 2,
+            "fp": 15,
+            "other_negatives": {
+              "false_positive_rate": 0.6666666666666666,
+              "fp": 14,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.8947368421052632,
+            "tn": 9,
+            "tp": 17,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.6046511627906976,
+              "auroc": 0.8508771929824561,
+              "birds": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 1,
+                "group_n": 2,
+                "n": 3
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.625,
+                  "fp": 10,
+                  "n": 16
+                },
+                "bird": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 1,
+                  "n": 3
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.8,
+                  "fp": 4,
+                  "n": 5
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 12,
+                    "sources": 16
+                  },
+                  "bird": {
+                    "groups": 2,
+                    "sources": 3
+                  },
+                  "drone": {
+                    "groups": 2,
+                    "sources": 19
+                  },
+                  "helicopter": {
+                    "groups": 4,
+                    "sources": 5
+                  }
+                },
+                "groups": 19,
+                "negative_groups": 18,
+                "negative_sources": 24,
+                "positive_groups": 2,
+                "positive_sources": 19,
+                "sources": 43
+              },
+              "false_positive_rate": 0.625,
+              "fn": 2,
+              "fp": 15,
+              "other_negatives": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 14,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.8947368421052632,
+              "tn": 9,
+              "tp": 17
+            }
+          }
+        },
+        "unpadded_only_exploratory": {
+          "auc": {
+            "all_folds_defined": true,
+            "per_fold": {
+              "0": {
+                "auroc": 0.7792207792207793,
+                "negative_n": 70,
+                "positive_n": 44,
+                "positive_negative_pairs": 3080
+              },
+              "1": {
+                "auroc": 0.855072463768116,
+                "negative_n": 23,
+                "positive_n": 24,
+                "positive_negative_pairs": 552
+              },
+              "2": {
+                "auroc": 0.8508771929824561,
+                "negative_n": 24,
+                "positive_n": 19,
+                "positive_negative_pairs": 456
+              }
+            },
+            "total_within_fold_pairs": 4088,
+            "weighted_within_fold_auroc": 0.7974559686888454,
+            "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+          },
+          "decisions": {
+            "accuracy": 0.5245098039215687,
+            "birds": {
+              "false_positive_rate": 0.84,
+              "fp": 21,
+              "group_n": 4,
+              "n": 25
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.6444444444444445,
+                "fp": 29,
+                "n": 45
+              },
+              "bird": {
+                "false_positive_rate": 0.84,
+                "fp": 21,
+                "n": 25
+              },
+              "helicopter": {
+                "false_positive_rate": 0.8297872340425532,
+                "fp": 39,
+                "n": 47
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 28,
+                  "sources": 45
+                },
+                "bird": {
+                  "groups": 4,
+                  "sources": 25
+                },
+                "drone": {
+                  "groups": 4,
+                  "sources": 87
+                },
+                "helicopter": {
+                  "groups": 10,
+                  "sources": 47
+                }
+              },
+              "groups": 43,
+              "negative_groups": 41,
+              "negative_sources": 117,
+              "positive_groups": 4,
+              "positive_sources": 87,
+              "sources": 204
+            },
+            "false_positive_rate": 0.7606837606837606,
+            "fn": 8,
+            "fp": 89,
+            "other_negatives": {
+              "false_positive_rate": 0.7391304347826086,
+              "fp": 68,
+              "group_n": 37,
+              "n": 92
+            },
+            "recall": 0.9080459770114943,
+            "tn": 28,
+            "tp": 79
+          },
+          "interpretation": "Fixed full-partition calibration thresholds; descriptive subgroup only, no subgroup refitting or threshold selection."
+        }
+      },
+      "full": {
+        "auc": {
+          "all_folds_defined": true,
+          "per_fold": {
+            "0": {
+              "auroc": 0.8866666666666667,
+              "negative_n": 72,
+              "positive_n": 50,
+              "positive_negative_pairs": 3600
+            },
+            "1": {
+              "auroc": 0.9452495974235104,
+              "negative_n": 23,
+              "positive_n": 27,
+              "positive_negative_pairs": 621
+            },
+            "2": {
+              "auroc": 0.7653508771929824,
+              "negative_n": 24,
+              "positive_n": 19,
+              "positive_negative_pairs": 456
+            }
+          },
+          "total_within_fold_pairs": 4677,
+          "weighted_within_fold_auroc": 0.8826170622193714,
+          "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+        },
+        "decisions": {
+          "accuracy": 0.5534883720930233,
+          "birds": {
+            "false_positive_rate": 0.84,
+            "fp": 21,
+            "group_n": 4,
+            "n": 25
+          },
+          "by_negative_class": {
+            "airplane": {
+              "false_positive_rate": 0.6521739130434783,
+              "fp": 30,
+              "n": 46
+            },
+            "bird": {
+              "false_positive_rate": 0.84,
+              "fp": 21,
+              "n": 25
+            },
+            "helicopter": {
+              "false_positive_rate": 0.8541666666666666,
+              "fp": 41,
+              "n": 48
+            }
+          },
+          "counts": {
+            "by_class": {
+              "airplane": {
+                "groups": 28,
+                "sources": 46
+              },
+              "bird": {
+                "groups": 4,
+                "sources": 25
+              },
+              "drone": {
+                "groups": 4,
+                "sources": 96
+              },
+              "helicopter": {
+                "groups": 10,
+                "sources": 48
+              }
+            },
+            "groups": 43,
+            "negative_groups": 41,
+            "negative_sources": 119,
+            "positive_groups": 4,
+            "positive_sources": 96,
+            "sources": 215
+          },
+          "false_positive_rate": 0.773109243697479,
+          "fn": 4,
+          "fp": 92,
+          "other_negatives": {
+            "false_positive_rate": 0.7553191489361702,
+            "fp": 71,
+            "group_n": 37,
+            "n": 94
+          },
+          "recall": 0.9583333333333334,
+          "tn": 27,
+          "tp": 92
+        },
+        "per_fold": {
+          "0": {
+            "accuracy": 0.4344262295081967,
+            "auroc": 0.8866666666666667,
+            "birds": {
+              "false_positive_rate": 1.0,
+              "fp": 20,
+              "group_n": 1,
+              "n": 20
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.8,
+                "fp": 12,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "n": 20
+              },
+              "helicopter": {
+                "false_positive_rate": 0.972972972972973,
+                "fp": 36,
+                "n": 37
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 5,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 20
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 50
+                },
+                "helicopter": {
+                  "groups": 1,
+                  "sources": 37
+                }
+              },
+              "groups": 7,
+              "negative_groups": 6,
+              "negative_sources": 72,
+              "positive_groups": 1,
+              "positive_sources": 50,
+              "sources": 122
+            },
+            "false_positive_rate": 0.9444444444444444,
+            "fn": 1,
+            "fp": 68,
+            "other_negatives": {
+              "false_positive_rate": 0.9230769230769231,
+              "fp": 48,
+              "group_n": 5,
+              "n": 52
+            },
+            "recall": 0.98,
+            "tn": 4,
+            "tp": 49,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.39473684210526316,
+              "auroc": 0.8873376623376623,
+              "birds": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "group_n": 1,
+                "n": 20
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.8571428571428571,
+                  "fp": 12,
+                  "n": 14
+                },
+                "bird": {
+                  "false_positive_rate": 1.0,
+                  "fp": 20,
+                  "n": 20
+                },
+                "helicopter": {
+                  "false_positive_rate": 1.0,
+                  "fp": 36,
+                  "n": 36
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 5,
+                    "sources": 14
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 20
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 44
+                  },
+                  "helicopter": {
+                    "groups": 1,
+                    "sources": 36
+                  }
+                },
+                "groups": 7,
+                "negative_groups": 6,
+                "negative_sources": 70,
+                "positive_groups": 1,
+                "positive_sources": 44,
+                "sources": 114
+              },
+              "false_positive_rate": 0.9714285714285714,
+              "fn": 1,
+              "fp": 68,
+              "other_negatives": {
+                "false_positive_rate": 0.96,
+                "fp": 48,
+                "group_n": 5,
+                "n": 50
+              },
+              "recall": 0.9772727272727273,
+              "tn": 2,
+              "tp": 43
+            }
+          },
+          "1": {
+            "accuracy": 0.78,
+            "auroc": 0.9452495974235104,
+            "birds": {
+              "false_positive_rate": 0.0,
+              "fp": 0,
+              "group_n": 1,
+              "n": 2
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.5333333333333333,
+                "fp": 8,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "n": 2
+              },
+              "helicopter": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 2,
+                "n": 6
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 11,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 2
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 27
+                },
+                "helicopter": {
+                  "groups": 5,
+                  "sources": 6
+                }
+              },
+              "groups": 17,
+              "negative_groups": 17,
+              "negative_sources": 23,
+              "positive_groups": 1,
+              "positive_sources": 27,
+              "sources": 50
+            },
+            "false_positive_rate": 0.43478260869565216,
+            "fn": 1,
+            "fp": 10,
+            "other_negatives": {
+              "false_positive_rate": 0.47619047619047616,
+              "fp": 10,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.9629629629629629,
+            "tn": 13,
+            "tp": 26,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.7659574468085106,
+              "auroc": 0.9402173913043478,
+              "birds": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "group_n": 1,
+                "n": 2
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.5333333333333333,
+                  "fp": 8,
+                  "n": 15
+                },
+                "bird": {
+                  "false_positive_rate": 0.0,
+                  "fp": 0,
+                  "n": 2
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 2,
+                  "n": 6
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 11,
+                    "sources": 15
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 2
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 24
+                  },
+                  "helicopter": {
+                    "groups": 5,
+                    "sources": 6
+                  }
+                },
+                "groups": 17,
+                "negative_groups": 17,
+                "negative_sources": 23,
+                "positive_groups": 1,
+                "positive_sources": 24,
+                "sources": 47
+              },
+              "false_positive_rate": 0.43478260869565216,
+              "fn": 1,
+              "fp": 10,
+              "other_negatives": {
+                "false_positive_rate": 0.47619047619047616,
+                "fp": 10,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.9583333333333334,
+              "tn": 13,
+              "tp": 23
+            }
+          },
+          "2": {
+            "accuracy": 0.627906976744186,
+            "auroc": 0.7653508771929824,
+            "birds": {
+              "false_positive_rate": 0.3333333333333333,
+              "fp": 1,
+              "group_n": 2,
+              "n": 3
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.625,
+                "fp": 10,
+                "n": 16
+              },
+              "bird": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 1,
+                "n": 3
+              },
+              "helicopter": {
+                "false_positive_rate": 0.6,
+                "fp": 3,
+                "n": 5
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 12,
+                  "sources": 16
+                },
+                "bird": {
+                  "groups": 2,
+                  "sources": 3
+                },
+                "drone": {
+                  "groups": 2,
+                  "sources": 19
+                },
+                "helicopter": {
+                  "groups": 4,
+                  "sources": 5
+                }
+              },
+              "groups": 19,
+              "negative_groups": 18,
+              "negative_sources": 24,
+              "positive_groups": 2,
+              "positive_sources": 19,
+              "sources": 43
+            },
+            "false_positive_rate": 0.5833333333333334,
+            "fn": 2,
+            "fp": 14,
+            "other_negatives": {
+              "false_positive_rate": 0.6190476190476191,
+              "fp": 13,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.8947368421052632,
+            "tn": 10,
+            "tp": 17,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.627906976744186,
+              "auroc": 0.7653508771929824,
+              "birds": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 1,
+                "group_n": 2,
+                "n": 3
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.625,
+                  "fp": 10,
+                  "n": 16
+                },
+                "bird": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 1,
+                  "n": 3
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.6,
+                  "fp": 3,
+                  "n": 5
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 12,
+                    "sources": 16
+                  },
+                  "bird": {
+                    "groups": 2,
+                    "sources": 3
+                  },
+                  "drone": {
+                    "groups": 2,
+                    "sources": 19
+                  },
+                  "helicopter": {
+                    "groups": 4,
+                    "sources": 5
+                  }
+                },
+                "groups": 19,
+                "negative_groups": 18,
+                "negative_sources": 24,
+                "positive_groups": 2,
+                "positive_sources": 19,
+                "sources": 43
+              },
+              "false_positive_rate": 0.5833333333333334,
+              "fn": 2,
+              "fp": 14,
+              "other_negatives": {
+                "false_positive_rate": 0.6190476190476191,
+                "fp": 13,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.8947368421052632,
+              "tn": 10,
+              "tp": 17
+            }
+          }
+        },
+        "unpadded_only_exploratory": {
+          "auc": {
+            "all_folds_defined": true,
+            "per_fold": {
+              "0": {
+                "auroc": 0.8873376623376623,
+                "negative_n": 70,
+                "positive_n": 44,
+                "positive_negative_pairs": 3080
+              },
+              "1": {
+                "auroc": 0.9402173913043478,
+                "negative_n": 23,
+                "positive_n": 24,
+                "positive_negative_pairs": 552
+              },
+              "2": {
+                "auroc": 0.7653508771929824,
+                "negative_n": 24,
+                "positive_n": 19,
+                "positive_negative_pairs": 456
+              }
+            },
+            "total_within_fold_pairs": 4088,
+            "weighted_within_fold_auroc": 0.8808708414872799,
+            "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+          },
+          "decisions": {
+            "accuracy": 0.5294117647058824,
+            "birds": {
+              "false_positive_rate": 0.84,
+              "fp": 21,
+              "group_n": 4,
+              "n": 25
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 30,
+                "n": 45
+              },
+              "bird": {
+                "false_positive_rate": 0.84,
+                "fp": 21,
+                "n": 25
+              },
+              "helicopter": {
+                "false_positive_rate": 0.8723404255319149,
+                "fp": 41,
+                "n": 47
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 28,
+                  "sources": 45
+                },
+                "bird": {
+                  "groups": 4,
+                  "sources": 25
+                },
+                "drone": {
+                  "groups": 4,
+                  "sources": 87
+                },
+                "helicopter": {
+                  "groups": 10,
+                  "sources": 47
+                }
+              },
+              "groups": 43,
+              "negative_groups": 41,
+              "negative_sources": 117,
+              "positive_groups": 4,
+              "positive_sources": 87,
+              "sources": 204
+            },
+            "false_positive_rate": 0.7863247863247863,
+            "fn": 4,
+            "fp": 92,
+            "other_negatives": {
+              "false_positive_rate": 0.7717391304347826,
+              "fp": 71,
+              "group_n": 37,
+              "n": 92
+            },
+            "recall": 0.9540229885057471,
+            "tn": 25,
+            "tp": 83
+          },
+          "interpretation": "Fixed full-partition calibration thresholds; descriptive subgroup only, no subgroup refitting or threshold selection."
+        }
+      }
+    },
+    "43": {
+      "border": {
+        "auc": {
+          "all_folds_defined": true,
+          "per_fold": {
+            "0": {
+              "auroc": 0.8277777777777777,
+              "negative_n": 72,
+              "positive_n": 50,
+              "positive_negative_pairs": 3600
+            },
+            "1": {
+              "auroc": 0.6924315619967794,
+              "negative_n": 23,
+              "positive_n": 27,
+              "positive_negative_pairs": 621
+            },
+            "2": {
+              "auroc": 0.8048245614035088,
+              "negative_n": 24,
+              "positive_n": 19,
+              "positive_negative_pairs": 456
+            }
+          },
+          "total_within_fold_pairs": 4677,
+          "weighted_within_fold_auroc": 0.8075689544579859,
+          "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+        },
+        "decisions": {
+          "accuracy": 0.7069767441860465,
+          "birds": {
+            "false_positive_rate": 0.64,
+            "fp": 16,
+            "group_n": 4,
+            "n": 25
+          },
+          "by_negative_class": {
+            "airplane": {
+              "false_positive_rate": 0.43478260869565216,
+              "fp": 20,
+              "n": 46
+            },
+            "bird": {
+              "false_positive_rate": 0.64,
+              "fp": 16,
+              "n": 25
+            },
+            "helicopter": {
+              "false_positive_rate": 0.2708333333333333,
+              "fp": 13,
+              "n": 48
+            }
+          },
+          "counts": {
+            "by_class": {
+              "airplane": {
+                "groups": 28,
+                "sources": 46
+              },
+              "bird": {
+                "groups": 4,
+                "sources": 25
+              },
+              "drone": {
+                "groups": 4,
+                "sources": 96
+              },
+              "helicopter": {
+                "groups": 10,
+                "sources": 48
+              }
+            },
+            "groups": 43,
+            "negative_groups": 41,
+            "negative_sources": 119,
+            "positive_groups": 4,
+            "positive_sources": 96,
+            "sources": 215
+          },
+          "false_positive_rate": 0.4117647058823529,
+          "fn": 14,
+          "fp": 49,
+          "other_negatives": {
+            "false_positive_rate": 0.35106382978723405,
+            "fp": 33,
+            "group_n": 37,
+            "n": 94
+          },
+          "recall": 0.8541666666666666,
+          "tn": 70,
+          "tp": 82
+        },
+        "per_fold": {
+          "0": {
+            "accuracy": 0.7786885245901639,
+            "auroc": 0.8277777777777777,
+            "birds": {
+              "false_positive_rate": 0.65,
+              "fp": 13,
+              "group_n": 1,
+              "n": 20
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.2,
+                "fp": 3,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 0.65,
+                "fp": 13,
+                "n": 20
+              },
+              "helicopter": {
+                "false_positive_rate": 0.10810810810810811,
+                "fp": 4,
+                "n": 37
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 5,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 20
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 50
+                },
+                "helicopter": {
+                  "groups": 1,
+                  "sources": 37
+                }
+              },
+              "groups": 7,
+              "negative_groups": 6,
+              "negative_sources": 72,
+              "positive_groups": 1,
+              "positive_sources": 50,
+              "sources": 122
+            },
+            "false_positive_rate": 0.2777777777777778,
+            "fn": 7,
+            "fp": 20,
+            "other_negatives": {
+              "false_positive_rate": 0.1346153846153846,
+              "fp": 7,
+              "group_n": 5,
+              "n": 52
+            },
+            "recall": 0.86,
+            "tn": 52,
+            "tp": 43,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.7631578947368421,
+              "auroc": 0.8116883116883117,
+              "birds": {
+                "false_positive_rate": 0.65,
+                "fp": 13,
+                "group_n": 1,
+                "n": 20
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.21428571428571427,
+                  "fp": 3,
+                  "n": 14
+                },
+                "bird": {
+                  "false_positive_rate": 0.65,
+                  "fp": 13,
+                  "n": 20
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.1111111111111111,
+                  "fp": 4,
+                  "n": 36
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 5,
+                    "sources": 14
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 20
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 44
+                  },
+                  "helicopter": {
+                    "groups": 1,
+                    "sources": 36
+                  }
+                },
+                "groups": 7,
+                "negative_groups": 6,
+                "negative_sources": 70,
+                "positive_groups": 1,
+                "positive_sources": 44,
+                "sources": 114
+              },
+              "false_positive_rate": 0.2857142857142857,
+              "fn": 7,
+              "fp": 20,
+              "other_negatives": {
+                "false_positive_rate": 0.14,
+                "fp": 7,
+                "group_n": 5,
+                "n": 50
+              },
+              "recall": 0.8409090909090909,
+              "tn": 50,
+              "tp": 37
+            }
+          },
+          "1": {
+            "accuracy": 0.66,
+            "auroc": 0.6924315619967794,
+            "birds": {
+              "false_positive_rate": 0.5,
+              "fp": 1,
+              "group_n": 1,
+              "n": 2
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 5,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 0.5,
+                "fp": 1,
+                "n": 2
+              },
+              "helicopter": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 4,
+                "n": 6
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 11,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 2
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 27
+                },
+                "helicopter": {
+                  "groups": 5,
+                  "sources": 6
+                }
+              },
+              "groups": 17,
+              "negative_groups": 17,
+              "negative_sources": 23,
+              "positive_groups": 1,
+              "positive_sources": 27,
+              "sources": 50
+            },
+            "false_positive_rate": 0.43478260869565216,
+            "fn": 7,
+            "fp": 10,
+            "other_negatives": {
+              "false_positive_rate": 0.42857142857142855,
+              "fp": 9,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.7407407407407407,
+            "tn": 13,
+            "tp": 20,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.6808510638297872,
+              "auroc": 0.7028985507246377,
+              "birds": {
+                "false_positive_rate": 0.5,
+                "fp": 1,
+                "group_n": 1,
+                "n": 2
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 5,
+                  "n": 15
+                },
+                "bird": {
+                  "false_positive_rate": 0.5,
+                  "fp": 1,
+                  "n": 2
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.6666666666666666,
+                  "fp": 4,
+                  "n": 6
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 11,
+                    "sources": 15
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 2
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 24
+                  },
+                  "helicopter": {
+                    "groups": 5,
+                    "sources": 6
+                  }
+                },
+                "groups": 17,
+                "negative_groups": 17,
+                "negative_sources": 23,
+                "positive_groups": 1,
+                "positive_sources": 24,
+                "sources": 47
+              },
+              "false_positive_rate": 0.43478260869565216,
+              "fn": 5,
+              "fp": 10,
+              "other_negatives": {
+                "false_positive_rate": 0.42857142857142855,
+                "fp": 9,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.7916666666666666,
+              "tn": 13,
+              "tp": 19
+            }
+          },
+          "2": {
+            "accuracy": 0.5581395348837209,
+            "auroc": 0.8048245614035088,
+            "birds": {
+              "false_positive_rate": 0.6666666666666666,
+              "fp": 2,
+              "group_n": 2,
+              "n": 3
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.75,
+                "fp": 12,
+                "n": 16
+              },
+              "bird": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 2,
+                "n": 3
+              },
+              "helicopter": {
+                "false_positive_rate": 1.0,
+                "fp": 5,
+                "n": 5
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 12,
+                  "sources": 16
+                },
+                "bird": {
+                  "groups": 2,
+                  "sources": 3
+                },
+                "drone": {
+                  "groups": 2,
+                  "sources": 19
+                },
+                "helicopter": {
+                  "groups": 4,
+                  "sources": 5
+                }
+              },
+              "groups": 19,
+              "negative_groups": 18,
+              "negative_sources": 24,
+              "positive_groups": 2,
+              "positive_sources": 19,
+              "sources": 43
+            },
+            "false_positive_rate": 0.7916666666666666,
+            "fn": 0,
+            "fp": 19,
+            "other_negatives": {
+              "false_positive_rate": 0.8095238095238095,
+              "fp": 17,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 1.0,
+            "tn": 5,
+            "tp": 19,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.5581395348837209,
+              "auroc": 0.8048245614035088,
+              "birds": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 2,
+                "group_n": 2,
+                "n": 3
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.75,
+                  "fp": 12,
+                  "n": 16
+                },
+                "bird": {
+                  "false_positive_rate": 0.6666666666666666,
+                  "fp": 2,
+                  "n": 3
+                },
+                "helicopter": {
+                  "false_positive_rate": 1.0,
+                  "fp": 5,
+                  "n": 5
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 12,
+                    "sources": 16
+                  },
+                  "bird": {
+                    "groups": 2,
+                    "sources": 3
+                  },
+                  "drone": {
+                    "groups": 2,
+                    "sources": 19
+                  },
+                  "helicopter": {
+                    "groups": 4,
+                    "sources": 5
+                  }
+                },
+                "groups": 19,
+                "negative_groups": 18,
+                "negative_sources": 24,
+                "positive_groups": 2,
+                "positive_sources": 19,
+                "sources": 43
+              },
+              "false_positive_rate": 0.7916666666666666,
+              "fn": 0,
+              "fp": 19,
+              "other_negatives": {
+                "false_positive_rate": 0.8095238095238095,
+                "fp": 17,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 1.0,
+              "tn": 5,
+              "tp": 19
+            }
+          }
+        },
+        "unpadded_only_exploratory": {
+          "auc": {
+            "all_folds_defined": true,
+            "per_fold": {
+              "0": {
+                "auroc": 0.8116883116883117,
+                "negative_n": 70,
+                "positive_n": 44,
+                "positive_negative_pairs": 3080
+              },
+              "1": {
+                "auroc": 0.7028985507246377,
+                "negative_n": 23,
+                "positive_n": 24,
+                "positive_negative_pairs": 552
+              },
+              "2": {
+                "auroc": 0.8048245614035088,
+                "negative_n": 24,
+                "positive_n": 19,
+                "positive_negative_pairs": 456
+              }
+            },
+            "total_within_fold_pairs": 4088,
+            "weighted_within_fold_auroc": 0.7962328767123288,
+            "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+          },
+          "decisions": {
+            "accuracy": 0.7009803921568627,
+            "birds": {
+              "false_positive_rate": 0.64,
+              "fp": 16,
+              "group_n": 4,
+              "n": 25
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.4444444444444444,
+                "fp": 20,
+                "n": 45
+              },
+              "bird": {
+                "false_positive_rate": 0.64,
+                "fp": 16,
+                "n": 25
+              },
+              "helicopter": {
+                "false_positive_rate": 0.2765957446808511,
+                "fp": 13,
+                "n": 47
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 28,
+                  "sources": 45
+                },
+                "bird": {
+                  "groups": 4,
+                  "sources": 25
+                },
+                "drone": {
+                  "groups": 4,
+                  "sources": 87
+                },
+                "helicopter": {
+                  "groups": 10,
+                  "sources": 47
+                }
+              },
+              "groups": 43,
+              "negative_groups": 41,
+              "negative_sources": 117,
+              "positive_groups": 4,
+              "positive_sources": 87,
+              "sources": 204
+            },
+            "false_positive_rate": 0.4188034188034188,
+            "fn": 12,
+            "fp": 49,
+            "other_negatives": {
+              "false_positive_rate": 0.358695652173913,
+              "fp": 33,
+              "group_n": 37,
+              "n": 92
+            },
+            "recall": 0.8620689655172413,
+            "tn": 68,
+            "tp": 75
+          },
+          "interpretation": "Fixed full-partition calibration thresholds; descriptive subgroup only, no subgroup refitting or threshold selection."
+        }
+      },
+      "central": {
+        "auc": {
+          "all_folds_defined": true,
+          "per_fold": {
+            "0": {
+              "auroc": 0.7888888888888889,
+              "negative_n": 72,
+              "positive_n": 50,
+              "positive_negative_pairs": 3600
+            },
+            "1": {
+              "auroc": 0.8631239935587761,
+              "negative_n": 23,
+              "positive_n": 27,
+              "positive_negative_pairs": 621
+            },
+            "2": {
+              "auroc": 0.8070175438596491,
+              "negative_n": 24,
+              "positive_n": 19,
+              "positive_negative_pairs": 456
+            }
+          },
+          "total_within_fold_pairs": 4677,
+          "weighted_within_fold_auroc": 0.8005131494547787,
+          "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+        },
+        "decisions": {
+          "accuracy": 0.5488372093023256,
+          "birds": {
+            "false_positive_rate": 0.84,
+            "fp": 21,
+            "group_n": 4,
+            "n": 25
+          },
+          "by_negative_class": {
+            "airplane": {
+              "false_positive_rate": 0.6086956521739131,
+              "fp": 28,
+              "n": 46
+            },
+            "bird": {
+              "false_positive_rate": 0.84,
+              "fp": 21,
+              "n": 25
+            },
+            "helicopter": {
+              "false_positive_rate": 0.8333333333333334,
+              "fp": 40,
+              "n": 48
+            }
+          },
+          "counts": {
+            "by_class": {
+              "airplane": {
+                "groups": 28,
+                "sources": 46
+              },
+              "bird": {
+                "groups": 4,
+                "sources": 25
+              },
+              "drone": {
+                "groups": 4,
+                "sources": 96
+              },
+              "helicopter": {
+                "groups": 10,
+                "sources": 48
+              }
+            },
+            "groups": 43,
+            "negative_groups": 41,
+            "negative_sources": 119,
+            "positive_groups": 4,
+            "positive_sources": 96,
+            "sources": 215
+          },
+          "false_positive_rate": 0.7478991596638656,
+          "fn": 8,
+          "fp": 89,
+          "other_negatives": {
+            "false_positive_rate": 0.723404255319149,
+            "fp": 68,
+            "group_n": 37,
+            "n": 94
+          },
+          "recall": 0.9166666666666666,
+          "tn": 30,
+          "tp": 88
+        },
+        "per_fold": {
+          "0": {
+            "accuracy": 0.4098360655737705,
+            "auroc": 0.7888888888888889,
+            "birds": {
+              "false_positive_rate": 1.0,
+              "fp": 20,
+              "group_n": 1,
+              "n": 20
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.9333333333333333,
+                "fp": 14,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "n": 20
+              },
+              "helicopter": {
+                "false_positive_rate": 1.0,
+                "fp": 37,
+                "n": 37
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 5,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 20
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 50
+                },
+                "helicopter": {
+                  "groups": 1,
+                  "sources": 37
+                }
+              },
+              "groups": 7,
+              "negative_groups": 6,
+              "negative_sources": 72,
+              "positive_groups": 1,
+              "positive_sources": 50,
+              "sources": 122
+            },
+            "false_positive_rate": 0.9861111111111112,
+            "fn": 1,
+            "fp": 71,
+            "other_negatives": {
+              "false_positive_rate": 0.9807692307692307,
+              "fp": 51,
+              "group_n": 5,
+              "n": 52
+            },
+            "recall": 0.98,
+            "tn": 1,
+            "tp": 49,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.37719298245614036,
+              "auroc": 0.7860389610389611,
+              "birds": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "group_n": 1,
+                "n": 20
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 1.0,
+                  "fp": 14,
+                  "n": 14
+                },
+                "bird": {
+                  "false_positive_rate": 1.0,
+                  "fp": 20,
+                  "n": 20
+                },
+                "helicopter": {
+                  "false_positive_rate": 1.0,
+                  "fp": 36,
+                  "n": 36
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 5,
+                    "sources": 14
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 20
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 44
+                  },
+                  "helicopter": {
+                    "groups": 1,
+                    "sources": 36
+                  }
+                },
+                "groups": 7,
+                "negative_groups": 6,
+                "negative_sources": 70,
+                "positive_groups": 1,
+                "positive_sources": 44,
+                "sources": 114
+              },
+              "false_positive_rate": 1.0,
+              "fn": 1,
+              "fp": 70,
+              "other_negatives": {
+                "false_positive_rate": 1.0,
+                "fp": 50,
+                "group_n": 5,
+                "n": 50
+              },
+              "recall": 0.9772727272727273,
+              "tn": 0,
+              "tp": 43
+            }
+          },
+          "1": {
+            "accuracy": 0.82,
+            "auroc": 0.8631239935587761,
+            "birds": {
+              "false_positive_rate": 0.0,
+              "fp": 0,
+              "group_n": 1,
+              "n": 2
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 5,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "n": 2
+              },
+              "helicopter": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "n": 6
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 11,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 2
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 27
+                },
+                "helicopter": {
+                  "groups": 5,
+                  "sources": 6
+                }
+              },
+              "groups": 17,
+              "negative_groups": 17,
+              "negative_sources": 23,
+              "positive_groups": 1,
+              "positive_sources": 27,
+              "sources": 50
+            },
+            "false_positive_rate": 0.21739130434782608,
+            "fn": 4,
+            "fp": 5,
+            "other_negatives": {
+              "false_positive_rate": 0.23809523809523808,
+              "fp": 5,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.8518518518518519,
+            "tn": 18,
+            "tp": 23,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.8085106382978723,
+              "auroc": 0.8605072463768116,
+              "birds": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "group_n": 1,
+                "n": 2
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 5,
+                  "n": 15
+                },
+                "bird": {
+                  "false_positive_rate": 0.0,
+                  "fp": 0,
+                  "n": 2
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.0,
+                  "fp": 0,
+                  "n": 6
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 11,
+                    "sources": 15
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 2
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 24
+                  },
+                  "helicopter": {
+                    "groups": 5,
+                    "sources": 6
+                  }
+                },
+                "groups": 17,
+                "negative_groups": 17,
+                "negative_sources": 23,
+                "positive_groups": 1,
+                "positive_sources": 24,
+                "sources": 47
+              },
+              "false_positive_rate": 0.21739130434782608,
+              "fn": 4,
+              "fp": 5,
+              "other_negatives": {
+                "false_positive_rate": 0.23809523809523808,
+                "fp": 5,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.8333333333333334,
+              "tn": 18,
+              "tp": 20
+            }
+          },
+          "2": {
+            "accuracy": 0.627906976744186,
+            "auroc": 0.8070175438596491,
+            "birds": {
+              "false_positive_rate": 0.3333333333333333,
+              "fp": 1,
+              "group_n": 2,
+              "n": 3
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.5625,
+                "fp": 9,
+                "n": 16
+              },
+              "bird": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 1,
+                "n": 3
+              },
+              "helicopter": {
+                "false_positive_rate": 0.6,
+                "fp": 3,
+                "n": 5
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 12,
+                  "sources": 16
+                },
+                "bird": {
+                  "groups": 2,
+                  "sources": 3
+                },
+                "drone": {
+                  "groups": 2,
+                  "sources": 19
+                },
+                "helicopter": {
+                  "groups": 4,
+                  "sources": 5
+                }
+              },
+              "groups": 19,
+              "negative_groups": 18,
+              "negative_sources": 24,
+              "positive_groups": 2,
+              "positive_sources": 19,
+              "sources": 43
+            },
+            "false_positive_rate": 0.5416666666666666,
+            "fn": 3,
+            "fp": 13,
+            "other_negatives": {
+              "false_positive_rate": 0.5714285714285714,
+              "fp": 12,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.8421052631578947,
+            "tn": 11,
+            "tp": 16,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.627906976744186,
+              "auroc": 0.8070175438596491,
+              "birds": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 1,
+                "group_n": 2,
+                "n": 3
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.5625,
+                  "fp": 9,
+                  "n": 16
+                },
+                "bird": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 1,
+                  "n": 3
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.6,
+                  "fp": 3,
+                  "n": 5
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 12,
+                    "sources": 16
+                  },
+                  "bird": {
+                    "groups": 2,
+                    "sources": 3
+                  },
+                  "drone": {
+                    "groups": 2,
+                    "sources": 19
+                  },
+                  "helicopter": {
+                    "groups": 4,
+                    "sources": 5
+                  }
+                },
+                "groups": 19,
+                "negative_groups": 18,
+                "negative_sources": 24,
+                "positive_groups": 2,
+                "positive_sources": 19,
+                "sources": 43
+              },
+              "false_positive_rate": 0.5416666666666666,
+              "fn": 3,
+              "fp": 13,
+              "other_negatives": {
+                "false_positive_rate": 0.5714285714285714,
+                "fp": 12,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.8421052631578947,
+              "tn": 11,
+              "tp": 16
+            }
+          }
+        },
+        "unpadded_only_exploratory": {
+          "auc": {
+            "all_folds_defined": true,
+            "per_fold": {
+              "0": {
+                "auroc": 0.7860389610389611,
+                "negative_n": 70,
+                "positive_n": 44,
+                "positive_negative_pairs": 3080
+              },
+              "1": {
+                "auroc": 0.8605072463768116,
+                "negative_n": 23,
+                "positive_n": 24,
+                "positive_negative_pairs": 552
+              },
+              "2": {
+                "auroc": 0.8070175438596491,
+                "negative_n": 24,
+                "positive_n": 19,
+                "positive_negative_pairs": 456
+              }
+            },
+            "total_within_fold_pairs": 4088,
+            "weighted_within_fold_auroc": 0.7984344422700587,
+            "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+          },
+          "decisions": {
+            "accuracy": 0.5294117647058824,
+            "birds": {
+              "false_positive_rate": 0.84,
+              "fp": 21,
+              "group_n": 4,
+              "n": 25
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.6222222222222222,
+                "fp": 28,
+                "n": 45
+              },
+              "bird": {
+                "false_positive_rate": 0.84,
+                "fp": 21,
+                "n": 25
+              },
+              "helicopter": {
+                "false_positive_rate": 0.8297872340425532,
+                "fp": 39,
+                "n": 47
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 28,
+                  "sources": 45
+                },
+                "bird": {
+                  "groups": 4,
+                  "sources": 25
+                },
+                "drone": {
+                  "groups": 4,
+                  "sources": 87
+                },
+                "helicopter": {
+                  "groups": 10,
+                  "sources": 47
+                }
+              },
+              "groups": 43,
+              "negative_groups": 41,
+              "negative_sources": 117,
+              "positive_groups": 4,
+              "positive_sources": 87,
+              "sources": 204
+            },
+            "false_positive_rate": 0.7521367521367521,
+            "fn": 8,
+            "fp": 88,
+            "other_negatives": {
+              "false_positive_rate": 0.7282608695652174,
+              "fp": 67,
+              "group_n": 37,
+              "n": 92
+            },
+            "recall": 0.9080459770114943,
+            "tn": 29,
+            "tp": 79
+          },
+          "interpretation": "Fixed full-partition calibration thresholds; descriptive subgroup only, no subgroup refitting or threshold selection."
+        }
+      },
+      "full": {
+        "auc": {
+          "all_folds_defined": true,
+          "per_fold": {
+            "0": {
+              "auroc": 0.8736111111111111,
+              "negative_n": 72,
+              "positive_n": 50,
+              "positive_negative_pairs": 3600
+            },
+            "1": {
+              "auroc": 0.8872785829307569,
+              "negative_n": 23,
+              "positive_n": 27,
+              "positive_negative_pairs": 621
+            },
+            "2": {
+              "auroc": 0.706140350877193,
+              "negative_n": 24,
+              "positive_n": 19,
+              "positive_negative_pairs": 456
+            }
+          },
+          "total_within_fold_pairs": 4677,
+          "weighted_within_fold_auroc": 0.8590977122086808,
+          "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+        },
+        "decisions": {
+          "accuracy": 0.5395348837209303,
+          "birds": {
+            "false_positive_rate": 0.84,
+            "fp": 21,
+            "group_n": 4,
+            "n": 25
+          },
+          "by_negative_class": {
+            "airplane": {
+              "false_positive_rate": 0.6956521739130435,
+              "fp": 32,
+              "n": 46
+            },
+            "bird": {
+              "false_positive_rate": 0.84,
+              "fp": 21,
+              "n": 25
+            },
+            "helicopter": {
+              "false_positive_rate": 0.875,
+              "fp": 42,
+              "n": 48
+            }
+          },
+          "counts": {
+            "by_class": {
+              "airplane": {
+                "groups": 28,
+                "sources": 46
+              },
+              "bird": {
+                "groups": 4,
+                "sources": 25
+              },
+              "drone": {
+                "groups": 4,
+                "sources": 96
+              },
+              "helicopter": {
+                "groups": 10,
+                "sources": 48
+              }
+            },
+            "groups": 43,
+            "negative_groups": 41,
+            "negative_sources": 119,
+            "positive_groups": 4,
+            "positive_sources": 96,
+            "sources": 215
+          },
+          "false_positive_rate": 0.7983193277310925,
+          "fn": 4,
+          "fp": 95,
+          "other_negatives": {
+            "false_positive_rate": 0.7872340425531915,
+            "fp": 74,
+            "group_n": 37,
+            "n": 94
+          },
+          "recall": 0.9583333333333334,
+          "tn": 24,
+          "tp": 92
+        },
+        "per_fold": {
+          "0": {
+            "accuracy": 0.4426229508196721,
+            "auroc": 0.8736111111111111,
+            "birds": {
+              "false_positive_rate": 1.0,
+              "fp": 20,
+              "group_n": 1,
+              "n": 20
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.8,
+                "fp": 12,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "n": 20
+              },
+              "helicopter": {
+                "false_positive_rate": 0.972972972972973,
+                "fp": 36,
+                "n": 37
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 5,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 20
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 50
+                },
+                "helicopter": {
+                  "groups": 1,
+                  "sources": 37
+                }
+              },
+              "groups": 7,
+              "negative_groups": 6,
+              "negative_sources": 72,
+              "positive_groups": 1,
+              "positive_sources": 50,
+              "sources": 122
+            },
+            "false_positive_rate": 0.9444444444444444,
+            "fn": 0,
+            "fp": 68,
+            "other_negatives": {
+              "false_positive_rate": 0.9230769230769231,
+              "fp": 48,
+              "group_n": 5,
+              "n": 52
+            },
+            "recall": 1.0,
+            "tn": 4,
+            "tp": 50,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.40350877192982454,
+              "auroc": 0.8769480519480519,
+              "birds": {
+                "false_positive_rate": 1.0,
+                "fp": 20,
+                "group_n": 1,
+                "n": 20
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.8571428571428571,
+                  "fp": 12,
+                  "n": 14
+                },
+                "bird": {
+                  "false_positive_rate": 1.0,
+                  "fp": 20,
+                  "n": 20
+                },
+                "helicopter": {
+                  "false_positive_rate": 1.0,
+                  "fp": 36,
+                  "n": 36
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 5,
+                    "sources": 14
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 20
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 44
+                  },
+                  "helicopter": {
+                    "groups": 1,
+                    "sources": 36
+                  }
+                },
+                "groups": 7,
+                "negative_groups": 6,
+                "negative_sources": 70,
+                "positive_groups": 1,
+                "positive_sources": 44,
+                "sources": 114
+              },
+              "false_positive_rate": 0.9714285714285714,
+              "fn": 0,
+              "fp": 68,
+              "other_negatives": {
+                "false_positive_rate": 0.96,
+                "fp": 48,
+                "group_n": 5,
+                "n": 50
+              },
+              "recall": 1.0,
+              "tn": 2,
+              "tp": 44
+            }
+          },
+          "1": {
+            "accuracy": 0.74,
+            "auroc": 0.8872785829307569,
+            "birds": {
+              "false_positive_rate": 0.0,
+              "fp": 0,
+              "group_n": 1,
+              "n": 2
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.6666666666666666,
+                "fp": 10,
+                "n": 15
+              },
+              "bird": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "n": 2
+              },
+              "helicopter": {
+                "false_positive_rate": 0.5,
+                "fp": 3,
+                "n": 6
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 11,
+                  "sources": 15
+                },
+                "bird": {
+                  "groups": 1,
+                  "sources": 2
+                },
+                "drone": {
+                  "groups": 1,
+                  "sources": 27
+                },
+                "helicopter": {
+                  "groups": 5,
+                  "sources": 6
+                }
+              },
+              "groups": 17,
+              "negative_groups": 17,
+              "negative_sources": 23,
+              "positive_groups": 1,
+              "positive_sources": 27,
+              "sources": 50
+            },
+            "false_positive_rate": 0.5652173913043478,
+            "fn": 0,
+            "fp": 13,
+            "other_negatives": {
+              "false_positive_rate": 0.6190476190476191,
+              "fp": 13,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 1.0,
+            "tn": 10,
+            "tp": 27,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.723404255319149,
+              "auroc": 0.8840579710144928,
+              "birds": {
+                "false_positive_rate": 0.0,
+                "fp": 0,
+                "group_n": 1,
+                "n": 2
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.6666666666666666,
+                  "fp": 10,
+                  "n": 15
+                },
+                "bird": {
+                  "false_positive_rate": 0.0,
+                  "fp": 0,
+                  "n": 2
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.5,
+                  "fp": 3,
+                  "n": 6
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 11,
+                    "sources": 15
+                  },
+                  "bird": {
+                    "groups": 1,
+                    "sources": 2
+                  },
+                  "drone": {
+                    "groups": 1,
+                    "sources": 24
+                  },
+                  "helicopter": {
+                    "groups": 5,
+                    "sources": 6
+                  }
+                },
+                "groups": 17,
+                "negative_groups": 17,
+                "negative_sources": 23,
+                "positive_groups": 1,
+                "positive_sources": 24,
+                "sources": 47
+              },
+              "false_positive_rate": 0.5652173913043478,
+              "fn": 0,
+              "fp": 13,
+              "other_negatives": {
+                "false_positive_rate": 0.6190476190476191,
+                "fp": 13,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 1.0,
+              "tn": 10,
+              "tp": 24
+            }
+          },
+          "2": {
+            "accuracy": 0.5813953488372093,
+            "auroc": 0.706140350877193,
+            "birds": {
+              "false_positive_rate": 0.3333333333333333,
+              "fp": 1,
+              "group_n": 2,
+              "n": 3
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.625,
+                "fp": 10,
+                "n": 16
+              },
+              "bird": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 1,
+                "n": 3
+              },
+              "helicopter": {
+                "false_positive_rate": 0.6,
+                "fp": 3,
+                "n": 5
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 12,
+                  "sources": 16
+                },
+                "bird": {
+                  "groups": 2,
+                  "sources": 3
+                },
+                "drone": {
+                  "groups": 2,
+                  "sources": 19
+                },
+                "helicopter": {
+                  "groups": 4,
+                  "sources": 5
+                }
+              },
+              "groups": 19,
+              "negative_groups": 18,
+              "negative_sources": 24,
+              "positive_groups": 2,
+              "positive_sources": 19,
+              "sources": 43
+            },
+            "false_positive_rate": 0.5833333333333334,
+            "fn": 4,
+            "fp": 14,
+            "other_negatives": {
+              "false_positive_rate": 0.6190476190476191,
+              "fp": 13,
+              "group_n": 16,
+              "n": 21
+            },
+            "recall": 0.7894736842105263,
+            "tn": 10,
+            "tp": 15,
+            "unpadded_only_exploratory": {
+              "accuracy": 0.5813953488372093,
+              "auroc": 0.706140350877193,
+              "birds": {
+                "false_positive_rate": 0.3333333333333333,
+                "fp": 1,
+                "group_n": 2,
+                "n": 3
+              },
+              "by_negative_class": {
+                "airplane": {
+                  "false_positive_rate": 0.625,
+                  "fp": 10,
+                  "n": 16
+                },
+                "bird": {
+                  "false_positive_rate": 0.3333333333333333,
+                  "fp": 1,
+                  "n": 3
+                },
+                "helicopter": {
+                  "false_positive_rate": 0.6,
+                  "fp": 3,
+                  "n": 5
+                }
+              },
+              "counts": {
+                "by_class": {
+                  "airplane": {
+                    "groups": 12,
+                    "sources": 16
+                  },
+                  "bird": {
+                    "groups": 2,
+                    "sources": 3
+                  },
+                  "drone": {
+                    "groups": 2,
+                    "sources": 19
+                  },
+                  "helicopter": {
+                    "groups": 4,
+                    "sources": 5
+                  }
+                },
+                "groups": 19,
+                "negative_groups": 18,
+                "negative_sources": 24,
+                "positive_groups": 2,
+                "positive_sources": 19,
+                "sources": 43
+              },
+              "false_positive_rate": 0.5833333333333334,
+              "fn": 4,
+              "fp": 14,
+              "other_negatives": {
+                "false_positive_rate": 0.6190476190476191,
+                "fp": 13,
+                "group_n": 16,
+                "n": 21
+              },
+              "recall": 0.7894736842105263,
+              "tn": 10,
+              "tp": 15
+            }
+          }
+        },
+        "unpadded_only_exploratory": {
+          "auc": {
+            "all_folds_defined": true,
+            "per_fold": {
+              "0": {
+                "auroc": 0.8769480519480519,
+                "negative_n": 70,
+                "positive_n": 44,
+                "positive_negative_pairs": 3080
+              },
+              "1": {
+                "auroc": 0.8840579710144928,
+                "negative_n": 23,
+                "positive_n": 24,
+                "positive_negative_pairs": 552
+              },
+              "2": {
+                "auroc": 0.706140350877193,
+                "negative_n": 24,
+                "positive_n": 19,
+                "positive_negative_pairs": 456
+              }
+            },
+            "total_within_fold_pairs": 4088,
+            "weighted_within_fold_auroc": 0.8588551859099804,
+            "weighting": "number of positive-negative pairs within each fold; no cross-fold score comparison"
+          },
+          "decisions": {
+            "accuracy": 0.5147058823529411,
+            "birds": {
+              "false_positive_rate": 0.84,
+              "fp": 21,
+              "group_n": 4,
+              "n": 25
+            },
+            "by_negative_class": {
+              "airplane": {
+                "false_positive_rate": 0.7111111111111111,
+                "fp": 32,
+                "n": 45
+              },
+              "bird": {
+                "false_positive_rate": 0.84,
+                "fp": 21,
+                "n": 25
+              },
+              "helicopter": {
+                "false_positive_rate": 0.8936170212765957,
+                "fp": 42,
+                "n": 47
+              }
+            },
+            "counts": {
+              "by_class": {
+                "airplane": {
+                  "groups": 28,
+                  "sources": 45
+                },
+                "bird": {
+                  "groups": 4,
+                  "sources": 25
+                },
+                "drone": {
+                  "groups": 4,
+                  "sources": 87
+                },
+                "helicopter": {
+                  "groups": 10,
+                  "sources": 47
+                }
+              },
+              "groups": 43,
+              "negative_groups": 41,
+              "negative_sources": 117,
+              "positive_groups": 4,
+              "positive_sources": 87,
+              "sources": 204
+            },
+            "false_positive_rate": 0.811965811965812,
+            "fn": 4,
+            "fp": 95,
+            "other_negatives": {
+              "false_positive_rate": 0.8043478260869565,
+              "fp": 74,
+              "group_n": 37,
+              "n": 92
+            },
+            "recall": 0.9540229885057471,
+            "tn": 22,
+            "tp": 83
+          },
+          "interpretation": "Fixed full-partition calibration thresholds; descriptive subgroup only, no subgroup refitting or threshold selection."
+        }
+      }
+    }
+  },
+  "uncertainty_interpretation": "Intervals condition on trained heads, recovered groups and fixed calibration; resampling does not quantify all model-fitting, fold-selection or site uncertainty. Sparse positive groups and undefined replicates limit inference."
+}
